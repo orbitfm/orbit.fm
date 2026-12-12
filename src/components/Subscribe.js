@@ -1,7 +1,7 @@
 import React from 'react';
 import PropTypes from 'prop-types';
-import styled from 'react-emotion';
-import Img from 'gatsby-image';
+import styled from '@emotion/styled';
+import { GatsbyImage } from 'gatsby-plugin-image';
 
 const Container = styled.div`
   display: flex;
@@ -26,7 +26,7 @@ const Subscribe = ({ links }) => {
   }
   const simpleLinks = links.map(l => ({
     id: l.id,
-    fixed: l.linkType.image.fixed,
+    fixed: l.linkType.image.gatsbyImageData,
     link: l.url,
   }));
   return (
@@ -36,7 +36,11 @@ const Subscribe = ({ links }) => {
         {simpleLinks.map(l => (
           <a href={l.link} key={l.id} target="_blank" rel="noopener noreferrer">
             <Image>
-              <Img fixed={l.fixed} />
+              <GatsbyImage
+                image={l.fixed}
+                alt=""
+                style={{ display: 'inline-block' }}
+              />
             </Image>
           </a>
         ))}

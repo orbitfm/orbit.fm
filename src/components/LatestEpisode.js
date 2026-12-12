@@ -1,8 +1,8 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 import { Link } from 'gatsby';
-import Img from 'gatsby-image';
-import styled from 'react-emotion';
+import { GatsbyImage } from 'gatsby-plugin-image';
+import styled from '@emotion/styled';
 import humanizeList from 'humanize-list';
 
 const Image = styled.div`
@@ -25,7 +25,7 @@ const LatestEpisode = ({
   <div>
     {fluidImage && (
       <Image>
-        <Img fluid={fluidImage} />
+        <GatsbyImage image={fluidImage} alt="" />
       </Image>
     )}
     <h2>Latest Episode</h2>

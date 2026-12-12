@@ -1,7 +1,7 @@
 import React from 'react';
-import styled from 'react-emotion';
+import styled from '@emotion/styled';
 import { graphql, Link } from 'gatsby';
-import Img from 'gatsby-image';
+import { GatsbyImage } from 'gatsby-plugin-image';
 
 import Layout from '../components/Layout';
 import Page from '../components/Page';
@@ -32,7 +32,7 @@ const Shows = ({ data }) => (
           <Item key={node.id}>
             <ImageContainer>
               <Link to={`/${node.fields.slug}`}>
-                <Img fluid={node.image.fluid} />
+                <GatsbyImage image={node.image.gatsbyImageData} alt="" />
               </Link>
             </ImageContainer>
             <div>
@@ -58,9 +58,12 @@ export const query = graphql`
           id
           name
           image {
-            fluid(maxWidth: 150) {
-              ...GatsbyContentfulFluid
-            }
+            gatsbyImageData(
+              layout: FULL_WIDTH
+              placeholder: BLURRED
+              breakpoints: [38, 75, 150, 225, 300]
+              sizes: "(max-width: 150px) 100vw, 150px"
+            )
           }
           description {
             description

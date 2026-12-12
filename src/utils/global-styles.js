@@ -1,6 +1,7 @@
-import { injectGlobal } from 'emotion';
+import React from 'react';
+import { Global, css } from '@emotion/react';
 
-injectGlobal`
+const styles = css`
   body {
     margin: 0;
     color: white;
@@ -20,3 +21,7 @@ injectGlobal`
     box-sizing: inherit;
   }
 `;
+
+const GlobalStyles = () => <Global styles={styles} />;
+
+export default GlobalStyles;

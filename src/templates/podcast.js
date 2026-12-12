@@ -31,7 +31,7 @@ export default ({ data }) => {
         color={podcast.primaryColor}
         sidePanelChildren={
           <PodcastInfo
-            fluidImage={podcast.image.fluid}
+            fluidImage={podcast.image.gatsbyImageData}
             podcastDescription={podcast.description.description}
             podcastName={podcast.name}
             podcastHosts={podcast.hosts}
@@ -69,9 +69,12 @@ export const query = graphql`
         description
       }
       image {
-        fluid(maxWidth: 320) {
-          ...GatsbyContentfulFluid
-        }
+        gatsbyImageData(
+          layout: FULL_WIDTH
+          placeholder: BLURRED
+          breakpoints: [80, 160, 320, 480, 640]
+          sizes: "(max-width: 320px) 100vw, 320px"
+        )
       }
       fields {
         slug
@@ -81,9 +84,7 @@ export const query = graphql`
         url
         linkType {
           image {
-            fixed(width: 40) {
-              ...GatsbyContentfulFixed
-            }
+            gatsbyImageData(layout: FIXED, width: 40, placeholder: BLURRED)
           }
         }
       }
@@ -95,9 +96,12 @@ export const query = graphql`
           slug
         }
         image {
-          fluid(maxWidth: 100) {
-            ...GatsbyContentfulFluid
-          }
+          gatsbyImageData(
+            layout: FULL_WIDTH
+            placeholder: BLURRED
+            breakpoints: [25, 50, 100, 150, 200]
+            sizes: "(max-width: 100px) 100vw, 100px"
+          )
         }
       }
       episode {

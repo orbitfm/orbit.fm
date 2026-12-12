@@ -1,6 +1,6 @@
 const podcastTopQuery = `
   {
-    allContentfulPodcast(filter: { active: { eq: true } } sort: { fields: name }) {
+    allContentfulPodcast(filter: { active: { eq: true } } sort: { name: ASC }) {
       edges {
         node {
           id
@@ -18,6 +18,8 @@ const podcastTopQuery = `
           }
           episode {
             id
+            contentful_id
+            spaceId
             episodeNumber
             audioUrl
             name
