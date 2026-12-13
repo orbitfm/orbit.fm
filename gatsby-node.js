@@ -148,3 +148,37 @@ exports.createPages = ({ graphql, actions }) => {
     });
   });
 };
+
+// React 18's streaming server renderer can leave NUL bytes in the generated
+// HTML when a multi-byte character (such as a curly apostrophe) straddles its
+// internal buffer boundary. No text is lost, the buffer is just flushed with
+// unused bytes. This is fixed in React 19, but react-helmet does not render
+// correctly on the server there, so strip them here instead.
+exports.onPostBuild = async ({ reporter }) => {
+  const fs = require(`fs`);
+  const publicDir = path.join(__dirname, `public`);
+  let fixed = 0;
+
+  const walk = dir => {
+    fs.readdirSync(dir, { withFileTypes: true }).forEach(entry => {
+      const file = path.join(dir, entry.name);
+      if (entry.isDirectory()) {
+        walk(file);
+      } else if (entry.name.endsWith(`.html`)) {
+        const html = fs.readFileSync(file);
+        if (html.includes(0)) {
+          fs.writeFileSync(
+            file,
+            html.filter(byte => byte !== 0)
+          );
+          fixed++;
+        }
+      }
+    });
+  };
+  walk(publicDir);
+
+  if (fixed > 0) {
+    reporter.info(`Removed stray NUL bytes from ${fixed} HTML file(s)`);
+  }
+};
