@@ -67,7 +67,7 @@ const IndexPage = ({ data }) => {
             name={episode.name}
             path={episode.fields.path}
             fluidImage={episode.podcast.image.gatsbyImageData}
-            podcastHosts={episode.podcast.hosts.map(h => h.name)}
+            hosts={(episode.hosts || []).map(h => h.name)}
             podcastName={episode.podcast.name}
             podcastPath={`/${episode.podcast.fields.slug}`}
             key={episode.id}
@@ -114,6 +114,9 @@ export const query = graphql`
             fields {
               path
             }
+            hosts {
+              name
+            }
             podcast {
               name
               primaryColor
@@ -127,13 +130,6 @@ export const query = graphql`
                   breakpoints: [175, 350, 700, 1050, 1400]
                   sizes: "(max-width: 700px) 100vw, 700px"
                 )
-              }
-              hosts {
-                id
-                name
-                fields {
-                  slug
-                }
               }
             }
           }
