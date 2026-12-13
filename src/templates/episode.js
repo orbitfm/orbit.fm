@@ -142,7 +142,7 @@ export default ({ data }) => {
   const episode = data.contentfulEpisode;
   const transcript = data.transcriptsJson && data.transcriptsJson.transcript;
   const transcriptsLink =
-    'https://github.com/orbitfm/orbit.fm/tree/master/transcripts';
+    'https://github.com/orbitfm/orbit.fm/tree/main/transcripts';
   const transcriptLink = `${transcriptsLink}/${episode.podcast.fields.slug}${
     episode.season ? `-${leftPad(episode.season, 3, '0')}` : ''
   }-${leftPad(episode.episodeNumber, 3, '0')}.txt`;
