@@ -1,0 +1,17 @@
+{
+  "name": "Komal Singh",
+  "image": "../images/people/komal-singh.jpg",
+  "description": "Komal is a Program Manager within Engineering at Google on the Ads Infrastructure team based out of Waterloo, Canada. She was inspired to write \"Ara The Star Engineer\" when her 4-year old daughter told her that “Engineers are Boys”.",
+  "links": [
+    {
+      "name": "Komal Singh's Twitter",
+      "url": "https://twitter.com/think_oid",
+      "linkType": "twitter"
+    },
+    {
+      "name": "Ara The Star Engineer",
+      "url": "https://www.arastarengineer.com/",
+      "linkType": "book"
+    }
+  ]
+}

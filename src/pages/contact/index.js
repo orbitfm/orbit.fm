@@ -76,7 +76,7 @@ const ContactPage = ({ data, location }) => {
         >
           <Label>Podcast:</Label>
           <select name="podcast">
-            {data.allContentfulPodcast.edges.map(({ node }) => (
+            {data.allPodcast.edges.map(({ node }) => (
               <option
                 value={node.name}
                 key={node.id}
@@ -108,7 +108,7 @@ export default ContactPage;
 
 export const query = graphql`
   query ContactQuery {
-    allContentfulPodcast(filter: { active: { eq: true } }) {
+    allPodcast(filter: { active: { eq: true } }, sort: { order: ASC }) {
       edges {
         node {
           id

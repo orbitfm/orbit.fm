@@ -1,0 +1,21 @@
+{
+  "name": "23: Code Girls: Part I",
+  "podcast": "bookbytes",
+  "episodeNumber": 23,
+  "shortDescription": "Safia compares the recruiting efforts to modern day, Jason looks at good qualities for cracking codes and did some research on Shakespeare authorship, Jen talks about the challenges women go through, and they talk about strategies for cracking codes.",
+  "publicationDate": "2019-04-18",
+  "duration": "00:50:22",
+  "audioUrl": "https://s3-us-west-2.amazonaws.com/bookbytes/bb-023.mp3",
+  "audioLength": 24460492,
+  "guid": "dd930860-4950-558b-89b1-bfc725ad2ee8",
+  "hosts": [
+    "safia-abdalla",
+    "jason-staten",
+    "adam-garrett-harris",
+    "jen-luker"
+  ],
+  "tags": [
+    "code-girls"
+  ],
+  "showNotes": "[Testing a Bacon-Shakespeare Cipher](https://shakespeareauthorship.com/bacpenl.html)\n\n[The Beatles Help! (NUJV!) Album Flag Semaphore Error](http://www.feelnumb.com/2009/03/31/the-beatles-nujv-help/)"
+}

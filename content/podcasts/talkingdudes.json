@@ -1,0 +1,55 @@
+{
+  "name": "Talking Dudes",
+  "active": true,
+  "order": 4,
+  "shortDescription": "A show with two dudes talking",
+  "description": "Join Jonathan and Adam as they talk about what's going on in their lives, the movies they're watching, and whatever else they decide to talk about. They both work in tech (development and IT), love movies, board games, and technology, and they're both Christians.",
+  "image": "../images/podcasts/talkingdudes.png",
+  "primaryColor": "#b3471f",
+  "hosts": [
+    "adam-garrett-harris",
+    "jonathan-caldwell"
+  ],
+  "subscriptionLinks": [
+    {
+      "name": "Talking Dudes RSS Link",
+      "url": "http://www.orbit.fm/talkingdudes/feed.rss",
+      "linkType": "rss"
+    },
+    {
+      "name": "Talking Dudes iTunes Link",
+      "url": "https://itunes.apple.com/us/podcast/talking-dudes/id1005448236",
+      "linkType": "itunes"
+    },
+    {
+      "name": "Talking Dudes Overcast",
+      "url": "https://overcast.fm/itunes1005448236/talking-dudes",
+      "linkType": "overcast"
+    },
+    {
+      "name": "Talking Dudes Pocket Casts Link",
+      "url": "http://pca.st/g4fR",
+      "linkType": "pocket-casts"
+    },
+    {
+      "name": "Talking Dudes Stitcher Link",
+      "url": "https://www.stitcher.com/podcast/orbitfm/talking-dudes",
+      "linkType": "stitcher-logo"
+    },
+    {
+      "name": "Talking Dudes Google Play Link",
+      "url": "https://play.google.com/music/m/Iytis2cijubyo4auqbyjubignnu?t=Talking_Dudes",
+      "linkType": "google-play"
+    },
+    {
+      "name": "Talking Dudes Spotify Link",
+      "url": "https://open.spotify.com/show/43Q7ARtpsd9Zwgsj7pxT7a",
+      "linkType": "spotify"
+    },
+    {
+      "name": "Talking Dudes Twitter Link",
+      "url": "https://twitter.com/talkingdudesfm",
+      "linkType": "twitter"
+    }
+  ]
+}

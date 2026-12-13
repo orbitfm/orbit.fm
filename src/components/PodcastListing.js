@@ -36,14 +36,17 @@ const EpisodeCount = styled.span`
 const Podcast = ({ podcast }) => (
   <PodcastContainer>
     <Link to={`/${podcast.fields.slug}`}>
-      <PodcastImage src={podcast.image.file.url} alt={`${podcast.name} logo`} />
+      <PodcastImage
+        src={podcast.image.publicURL}
+        alt={`${podcast.name} logo`}
+      />
     </Link>
     <PodcastDetails>
       <PodcastTitle>
         <Link to={`/${podcast.fields.slug}`}>{podcast.name}</Link>
-        <EpisodeCount>{podcast.episode.length} Episodes</EpisodeCount>
+        <EpisodeCount>{podcast.episodes.length} Episodes</EpisodeCount>
       </PodcastTitle>
-      <p>{podcast.description.description}</p>
+      <p>{podcast.description}</p>
     </PodcastDetails>
   </PodcastContainer>
 );

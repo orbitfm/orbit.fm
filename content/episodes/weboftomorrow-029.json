@@ -1,0 +1,18 @@
+{
+  "name": "29: Angular 2 - Aaron Costley",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 29,
+  "shortDescription": "In which I talk with Aaron Costley, a software engineer at Amazon, about Angular 2 and why he chose it for his latest project at Amazon.",
+  "publicationDate": "2016-12-19T00:00-07:00",
+  "duration": "00:17:42",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/2016-12-19-29.mp3",
+  "audioLength": 34055774,
+  "guid": "906940a5-0931-5d7e-85e1-d1fad7dbc06f",
+  "hosts": [
+    "adam-garrett-harris"
+  ],
+  "guests": [
+    "aaron-costley"
+  ],
+  "showNotes": "[Angular](https://angular.io/)\n\n## What's good about it\n\n1. It's created by Google\n1. Embraces web components\n1. [TypeScript](http://www.typescriptlang.org/)\n1. Very easy to build shareable components\n    [Swimlanes data table](https://github.com/Swimlane/angular-data-table)\n1. [Angular CLI](https://cli.angular.io/)\n\n## Downsides\n\n1. No Pug support yet\n1. Still bugs in the CLI\n1. Lacking documentation\n1. Things are constantly changing\n\n[TypeScript](http://www.typescriptlang.org/)\n[Babel](https://babeljs.io/)\n\n[SASS](http://sass-lang.com/)\n[Stylus](http://stylus-lang.com/)\n\nThe opinions expressed in this podcast, by the hosts or guests, are our own and may not reflect the opinions of our employers."
+}

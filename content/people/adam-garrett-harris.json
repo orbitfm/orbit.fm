@@ -1,0 +1,17 @@
+{
+  "name": "Adam Garrett-Harris",
+  "image": "../images/people/adam-garrett-harris.jpg",
+  "description": "Adam is the host of several shows on Orbit FM. He's a full-stack software engineer who loves using React. He loves JavaScript, typewriters, pens, and reading.",
+  "links": [
+    {
+      "name": "Adam's Website",
+      "url": "https://adam.garrett-harris.com",
+      "linkType": "website"
+    },
+    {
+      "name": "Adam's Twitter",
+      "url": "https://twitter.com/agarrharr",
+      "linkType": "twitter"
+    }
+  ]
+}

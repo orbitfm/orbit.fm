@@ -1,0 +1,16 @@
+{
+  "name": "15: Unit Testing",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 15,
+  "shortDescription": "In which we talk about what unit testing is and some of the benefits.",
+  "publicationDate": "2016-01-07T00:00-07:00",
+  "duration": "00:15:45",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/2016-01-07-15.m4a",
+  "audioLength": 32540836,
+  "guid": "17e6c6db-973e-5dfc-9514-bf98da51365d",
+  "hosts": [
+    "adam-garrett-harris",
+    "riley-carasquillo"
+  ],
+  "showNotes": "- [Some Examples](https://github.com/aharris88/javascript-katas)\n- [Mocha](http://mochajs.org/)\n- [Karma](http://karma-runner.github.io/0.13/index.html)\n- [Jasmine](http://jasmine.github.io/)"
+}

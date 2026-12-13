@@ -1,0 +1,18 @@
+{
+  "name": "45: Why PHP Gets a Bad Rep - Sammy Powers",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 45,
+  "shortDescription": "It's common to hear jokes about PHP being a terrible programming language, but it powers most of the web. I talked with Sammy Powers, host of PHP Roundtable, to see what we can learn from languages like PHP>",
+  "publicationDate": "2018-02-19T00:00-07:00",
+  "duration": "00:34:20",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/wot-045.mp3",
+  "audioLength": 34903004,
+  "guid": "5a967dc6-d316-53f1-b829-1e7c7bd12893",
+  "hosts": [
+    "adam-garrett-harris"
+  ],
+  "guests": [
+    "sammy-powers"
+  ],
+  "showNotes": "- [PHP Round Table](https://www.phproundtable.com/)\n- [phpsadness.com](http://phpsadness.com/)\n- [Zeev Suraski](https://twitter.com/zeevs)\n\n### Takeaways\n\n- Don't jump on the language bashing bandwagon. No language is perfect, and we can all learn things from other languages."
+}

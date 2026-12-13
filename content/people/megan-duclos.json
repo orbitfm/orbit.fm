@@ -1,0 +1,16 @@
+{
+  "name": "Megan Duclos",
+  "image": "../images/people/megan-duclos.jpg",
+  "links": [
+    {
+      "name": "Megan's Instagram",
+      "url": "https://www.instagram.com/megduclos",
+      "linkType": "instagram"
+    },
+    {
+      "name": "Megan's Twitter",
+      "url": "https://twitter.com/megan_duclos",
+      "linkType": "twitter"
+    }
+  ]
+}

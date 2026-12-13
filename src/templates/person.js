@@ -35,14 +35,14 @@ const Links = styled.div`
 `;
 
 export default ({ data }) => {
-  const person = data.contentfulPerson;
+  const person = data.person;
   return (
     <Layout description={person.fields.descriptionFormatted}>
       <Page title={person.name} headTitle={person.name}>
         <Container>
           {person.image && (
             <CircleImage
-              src={person.image.file.url}
+              src={person.image.publicURL}
               alt={person.name}
               width="100px"
               height="100px"
@@ -62,12 +62,12 @@ export default ({ data }) => {
                     target="
       _blank"
                     rel="noopener"
-                    key={link.id}
+                    key={link.url}
                   >
                     <img
                       title={link.linkType.name}
                       alt={link.linkType.name}
-                      src={link.linkType.image.file.url}
+                      src={link.linkType.image.publicURL}
                       width="20px"
                       height="20px"
                     />
@@ -76,8 +76,12 @@ export default ({ data }) => {
             </Links>
           </PersonDetails>
         </Container>
-        {person.podcast && <PodcastListing podcasts={person.podcast} />}
-        {person.episode && <EpisodeListingShort episodes={person.episode} />}
+        {person.podcasts.length > 0 && (
+          <PodcastListing podcasts={person.podcasts} />
+        )}
+        {person.episodes.length > 0 && (
+          <EpisodeListingShort episodes={person.episodes} />
+        )}
       </Page>
     </Layout>
   );
@@ -85,51 +89,38 @@ export default ({ data }) => {
 
 export const query = graphql`
   query PersonQuery($id: String!) {
-    contentfulPerson(id: { eq: $id }) {
+    person(id: { eq: $id }) {
       name
       image {
-        file {
-          url
-          fileName
-          contentType
-        }
+        publicURL
       }
       fields {
         descriptionFormatted
       }
       links {
-        id
         url
         linkType {
           name
           image {
-            file {
-              url
-              fileName
-              contentType
-            }
+            publicURL
           }
         }
       }
-      podcast {
+      podcasts {
         id
         name
-        description {
-          description
-        }
+        description
         image {
-          file {
-            url
-          }
+          publicURL
         }
         fields {
           slug
         }
-        episode {
+        episodes {
           id
         }
       }
-      episode {
+      episodes {
         id
         name
         publicationDate
@@ -139,9 +130,7 @@ export const query = graphql`
         podcast {
           name
           image {
-            file {
-              url
-            }
+            publicURL
           }
         }
       }

@@ -1,0 +1,18 @@
+{
+  "name": "49: Jen Luker - Accessibility (a11y)",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 49,
+  "shortDescription": "Jens shares what accessibility is, why it's important for everyone, and how it can increase your business revenue.",
+  "publicationDate": "2018-08-27",
+  "duration": "00:49:25",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/wot-049.mp3",
+  "audioLength": 23855957,
+  "guid": "b36387d1-c3c1-544e-8591-380273116773",
+  "hosts": [
+    "adam-garrett-harris"
+  ],
+  "guests": [
+    "jen-luker"
+  ],
+  "showNotes": "- [JAWS Screen Reader](https://www.freedomscientific.com/Products/Blindness/JAWS)\n- [Lighthouse in Chrome DevTools](https://developers.google.com/web/tools/lighthouse/)\n- [axe: the Accessibility Engine from Deque](https://www.deque.com/axe/)\n- [ELIA](https://www.kickstarter.com/projects/1693918890/eliathe-worlds-most-intuitive-tactile-reading-syst)\n- [Menu Concepts](https://www.w3.org/WAI/tutorials/menus/)\n- [Accessibility on MDN](https://developer.mozilla.org/en-US/docs/Web/Accessibility)\n- [WAI-ARIA](https://www.w3.org/WAI/standards-guidelines/aria/)\n\n### Footnotes\n\n1. There actually is [some caption access in movie theaters](https://www.nad.org/resources/technology/caption-access-in-movie-theaters/)"
+}

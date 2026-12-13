@@ -1,0 +1,20 @@
+{
+  "name": "18: The Imposter's Handbook: Testing and Essential Unix",
+  "podcast": "bookbytes",
+  "episodeNumber": 18,
+  "shortDescription": "Safia compares test code to cake batter, Safia and Jen talk about testing culture, Jason says Rust makes testing easier, and Adam compares Unix to Eunuchs.",
+  "publicationDate": "2018-12-17",
+  "duration": "00:51:39",
+  "audioUrl": "https://s3-us-west-2.amazonaws.com/bookbytes/bb-018.mp3",
+  "audioLength": 25075192,
+  "guid": "de7a9697-0116-5fb7-b156-34ad7fcb9d76",
+  "hosts": [
+    "safia-abdalla",
+    "jason-staten",
+    "adam-garrett-harris"
+  ],
+  "tags": [
+    "the-imposters-handbook"
+  ],
+  "showNotes": "[QuickCheck](https://en.wikipedia.org/wiki/QuickCheck)\n\n[Elm Fuzz Testing](https://elmprogramming.com/fuzz-testing.html)\n\n[Functional Core, Imperative Shell](https://www.destroyallsoftware.com/screencasts/catalog/functional-core-imperative-shell)\n\n[Make](https://en.wikipedia.org/wiki/Make_(software))\n\n[webpack](https://webpack.js.org/)\n\n[Parcel](https://parceljs.org/)\n\n[Open–closed principle](https://en.wikipedia.org/wiki/Open%E2%80%93closed_principle)\n\n[Everything is a file](https://en.wikipedia.org/wiki/Everything_is_a_file)\n\n[cat](https://en.wikipedia.org/wiki/Cat_(Unix))\n\n[Vim](https://en.wikipedia.org/wiki/Vim_(text_editor))\n\n[Emacs](https://en.wikipedia.org/wiki/Emacs)\n\n[ed](https://en.wikipedia.org/wiki/Ed_(text_editor))\n\n[xkcd Real Programmers](https://www.xkcd.com/378/)\n\n[cron](https://en.wikipedia.org/wiki/Cron)\n\n[flock](https://linux.die.net/man/1/flock)\n\n[nano](https://en.wikipedia.org/wiki/GNU_nano)\n\n[dotfiles](https://en.wikipedia.org/wiki/Hidden_file_and_hidden_directory)\n\n[Adam's dotfiles](https://github.com/agarrharr/settings)\n\n[Jason's dotfiles](https://github.com/statianzo/dotfiles)\n\n[Jen's dotfiles](https://github.com/knitcodemonkey/cfg)\n\n[Safia's dotfiles](https://github.com/captainsafia/dotfiles)\n\n[Notepad](https://en.wikipedia.org/wiki/Microsoft_Notepad)\n\n[Notepad++](https://en.wikipedia.org/wiki/Notepad%2B%2B)\n\n"
+}

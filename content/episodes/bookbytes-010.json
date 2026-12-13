@@ -1,0 +1,21 @@
+{
+  "name": "10: The Imposter's Handbook: Introduction and Computation",
+  "podcast": "bookbytes",
+  "episodeNumber": 10,
+  "shortDescription": "They talk about the first chapter, their computer science backgrounds, genetic algorithms, Star Trek, their first computers, and what they're looking forward to in the book.",
+  "publicationDate": "2018-06-25T00:00-06:00",
+  "duration": "00:56:51",
+  "audioUrl": "https://s3-us-west-2.amazonaws.com/bookbytes/bb-010.mp3",
+  "audioLength": 81893774,
+  "guid": "2cd305df-7618-55a5-afab-f9468bf66f88",
+  "hosts": [
+    "safia-abdalla",
+    "jen-luker",
+    "jason-staten",
+    "adam-garrett-harris"
+  ],
+  "tags": [
+    "the-imposters-handbook"
+  ],
+  "showNotes": "- [A Mind For Numbers: How to Excel at Math and Science (Even If You Flunked Algebra)](https://www.amazon.com/Mind-Numbers-Science-Flunked-Algebra-ebook/dp/B00G3L19ZU)\n- [Conversations with a six-year-old on functional programming](https://byorgey.wordpress.com/2018/05/06/conversations-with-a-six-year-old-on-functional-programming/)\n- [\"Darmok\" - Star Trek: The Next Generation](https://en.wikipedia.org/wiki/Darmok)\n- [A Gentle Guide to Genetic Algorithms - Safia Abdalla - Midwest.io 2015](https://www.youtube.com/watch?v=h_jsjPyNu9o)\n- [Wintergatan - Marble Machine](https://www.youtube.com/watch?v=IvUU8joBb1Q)\n- [Dell Dimension](https://en.wikipedia.org/wiki/Dell_Dimension)\n- [Commodore 64](https://en.wikipedia.org/wiki/Commodore_64)"
+}

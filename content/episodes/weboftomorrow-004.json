@@ -1,0 +1,16 @@
+{
+  "name": "4: Developer Tools",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 4,
+  "shortDescription": "In which we talk about Chrome Developer Tools and how to get started.",
+  "publicationDate": "2015-09-29T00:00-07:00",
+  "duration": "00:24:56",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/2015-09-29-4.m4a",
+  "audioLength": 49610354,
+  "guid": "487019db-64a8-53d2-bfaf-c6f3ffaa4047",
+  "hosts": [
+    "adam-garrett-harris",
+    "riley-carasquillo"
+  ],
+  "showNotes": "- [Discover DevTools](http://discover-devtools.codeschool.com/)"
+}

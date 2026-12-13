@@ -1,0 +1,15 @@
+{
+  "name": "1: Text Editors",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 1,
+  "shortDescription": "In which we talk about text editors.",
+  "publicationDate": "2015-08-27T00:00-07:00",
+  "duration": "00:15:00",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/2015-08-27-1.m4a",
+  "audioLength": 29879043,
+  "guid": "fa34fcd1-830d-56eb-ad82-99f18c8dc3f0",
+  "hosts": [
+    "adam-garrett-harris",
+    "riley-carasquillo"
+  ]
+}

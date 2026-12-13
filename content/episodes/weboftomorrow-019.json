@@ -1,0 +1,16 @@
+{
+  "name": "19: Event Handlers",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 19,
+  "shortDescription": "In which we talk about the JavaScript event handlers",
+  "publicationDate": "2016-02-19T00:00-07:00",
+  "duration": "00:10:45",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/2016-02-19-19.m4a",
+  "audioLength": 22108328,
+  "guid": "6cd2232f-a90e-5e73-b630-dcaf9ac28a9b",
+  "hosts": [
+    "adam-garrett-harris",
+    "riley-carasquillo"
+  ],
+  "showNotes": "- [jQuery events](http://api.jquery.com/category/events/)\n- [Dragula](http://bevacqua.github.io/dragula/)\n- [Hammer.js](http://hammerjs.github.io/)"
+}

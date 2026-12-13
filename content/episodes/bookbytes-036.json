@@ -1,0 +1,17 @@
+{
+  "name": "36: Seven Languages in Seven Weeks - Io",
+  "podcast": "bookbytes",
+  "episodeNumber": 36,
+  "shortDescription": "Adam thought Io is a weird language, it changed Jason's perspective, and Adam thought the interview with the creator was insightful.",
+  "publicationDate": "2020-10-26",
+  "recordingDate": "2019-10-15",
+  "duration": "00:57:32",
+  "audioUrl": "https://bookbytes.s3-us-west-2.amazonaws.com/bb-036.mp3",
+  "audioLength": 27899215,
+  "guid": "2536e6b2-09e1-543e-accd-514380886aed",
+  "hosts": [
+    "jason-staten",
+    "adam-garrett-harris"
+  ],
+  "showNotes": "[Seven Languages in Seven Weeks](https://www.goodreads.com/book/show/7912517-seven-languages-in-seven-weeks)\n\n[Blog post by _why](http://web.archive.org/web/20080430135919/http://hackety.org/2008/01/10/lazyBricksLazyMortar.html)\n\n[Jason's Io examples](https://git.sr.ht/~statianzo/sevenlangs/tree/master/io)\n\n[Adam's Io examples](https://github.com/agarrharr/learning/tree/master/io/1-seven-languages-in-seven-weeks)\n\n[The @ and @@ slots](https://github.com/IoLanguage/io/blob/fa791321d1921f0feef2f35ae0418bab0a662436/libs/iovm/io/Actor.io#L171)"
+}

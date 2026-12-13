@@ -1,0 +1,17 @@
+{
+  "name": "35: Seven Languages in Seven Weeks - Ruby",
+  "podcast": "bookbytes",
+  "episodeNumber": 35,
+  "shortDescription": "Adam and Jason talk about the benefits of learning new languages, they talk through their experience with Ruby, and discuss their solutions to the challenges in the book.",
+  "publicationDate": "2020-10-06",
+  "recordingDate": "2019-10-08",
+  "duration": "00:58:08",
+  "audioUrl": "https://bookbytes.s3-us-west-2.amazonaws.com/bb-035.mp3",
+  "audioLength": 28101914,
+  "guid": "aa106da1-438d-567a-b7f3-46d06df04301",
+  "hosts": [
+    "jason-staten",
+    "adam-garrett-harris"
+  ],
+  "showNotes": "[Seven Languages in Seven Weeks](https://www.goodreads.com/book/show/7912517-seven-languages-in-seven-weeks)\n\n[Jason's Ruby examples](https://git.sr.ht/~statianzo/sevenlangs/tree/master/ruby)\n\n[Adam's Ruby examples](https://github.com/agarrharr/learning/tree/master/ruby/8-seven-languages-in-seven-weeks)\n\n[Keyword arguments](https://docs.ruby-lang.org/en/2.5.0/syntax/calling_methods_rdoc.html#label-Keyword+Arguments)"
+}

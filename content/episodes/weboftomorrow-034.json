@@ -1,0 +1,18 @@
+{
+  "name": "34: Flexbox and Zombies - Dave Geddes",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 34,
+  "shortDescription": "Want to really master flexbox? Dave Geddes has made a course that will help you do just that. In this episode, I talk to him about flexbox, his new course, and why we should really master this stuff.",
+  "publicationDate": "2017-03-06T00:00-07:00",
+  "duration": "00:24:10",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/2017-03-06-34.mp3",
+  "audioLength": 46977191,
+  "guid": "68e001c1-c6b8-50fe-a1c2-eb42af72cbbb",
+  "hosts": [
+    "adam-garrett-harris"
+  ],
+  "guests": [
+    "dave-geddes"
+  ],
+  "showNotes": "- [Flexbugs](https://github.com/philipwalton/flexbugs)\n- [The Difference Between Width and Flex Basis](http://gedd.ski/post/the-difference-between-width-and-flex-basis/)\n- [Flexbox Zombies](http://flexboxzombies.com/)\n- [Dave's Blog](http://gedd.ski/)\n- [Dave's Twitter](https://twitter.com/geddski)"
+}

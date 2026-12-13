@@ -1,0 +1,17 @@
+{
+  "name": "39: Seven Languages in Seven Weeks - Erlang",
+  "podcast": "bookbytes",
+  "episodeNumber": 39,
+  "shortDescription": "Jason loved tinkering with Erlang, they both read a little bit of Learn You Some Erlang, and Adam had a hard time with concurrency.",
+  "publicationDate": "2020-11-16",
+  "recordingDate": "2019-12-03",
+  "duration": "00:57:32",
+  "audioUrl": "https://bookbytes.s3-us-west-2.amazonaws.com/bb-039.mp3",
+  "audioLength": 27897234,
+  "guid": "685dc7f9-e534-56a9-8c9a-54b076ede7da",
+  "hosts": [
+    "jason-staten",
+    "adam-garrett-harris"
+  ],
+  "showNotes": "[Seven Languages in Seven Weeks](https://www.goodreads.com/book/show/7912517-seven-languages-in-seven-weeks)\n\n[Adam's Erlang examples](https://github.com/agarrharr/learning/tree/master/erlang/1-seven-languages-in-seven-weeks)\n\n[Jason's Scala examples](https://git.sr.ht/~statianzo/sevenlangs/tree/master/erlang)\n\n[Learn You Some Erlang for great good!](https://learnyousomeerlang.com/)\n\n[dialyzer](https://erlang.org/doc/man/dialyzer.html)\n\n[BEAM (Erlang virtual machine)](https://en.wikipedia.org/wiki/BEAM_%28Erlang_virtual_machine%29)\n\n[OTP](http://erlang.org/doc/system_architecture_intro/sys_arch_intro.html)\n\n[Advent of Code](https://adventofcode.com/)"
+}

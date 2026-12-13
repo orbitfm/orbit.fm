@@ -1,0 +1,15 @@
+{
+  "name": "16: Method Chaining",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 16,
+  "shortDescription": "In which we talk about method chaining and some examples of where you might see it.",
+  "publicationDate": "2016-01-14T00:00-07:00",
+  "duration": "00:13:16",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/2016-01-14-16.m4a",
+  "audioLength": 26227529,
+  "guid": "78aa6973-6c8d-5b60-84a3-5ac83a525b22",
+  "hosts": [
+    "adam-garrett-harris",
+    "riley-carasquillo"
+  ]
+}

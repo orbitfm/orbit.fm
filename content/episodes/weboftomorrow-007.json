@@ -1,0 +1,16 @@
+{
+  "name": "7: Coding Resources",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 7,
+  "shortDescription": "In which we talk about where to learn about how to learn to code for the web.",
+  "publicationDate": "2015-10-08T00:00-07:00",
+  "duration": "00:18:51",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/2015-10-08-7.m4a",
+  "audioLength": 36230893,
+  "guid": "c9d9cbf3-3910-57a5-bf71-2ee3be30cbe3",
+  "hosts": [
+    "adam-garrett-harris",
+    "riley-carasquillo"
+  ],
+  "showNotes": "- [MDN](https://developer.mozilla.org/en-US/)\n- [Stackoverflow](http://stackoverflow.com/)\n- [Codeschool](https://www.codeschool.com/)\n- [Codecademy](https://www.codecademy.com/)\n- [Treehouse](https://teamtreehouse.com/)\n- [Lynda](http://www.lynda.com/)\n- [Udemy](https://www.udemy.com/)\n- [Pluralsight](http://www.pluralsight.com/)\n- [Coursera](https://www.coursera.org/)\n- [Udacity](https://www.udacity.com/)\n- [Kahn Academy](https://www.khanacademy.org/)\n- [Free Programming Books](https://github.com/vhf/free-programming-books)\n- [Eloquent JavaScript](http://www.amazon.com/Eloquent-JavaScript-Modern-Introduction-Programming/dp/1593275846)"
+}

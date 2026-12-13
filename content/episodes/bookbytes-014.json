@@ -1,0 +1,21 @@
+{
+  "name": "14: The Imposter's Handbook: Data Structures and Simple Algorithms",
+  "podcast": "bookbytes",
+  "episodeNumber": 14,
+  "shortDescription": "The hosts cover one algorithm each, after wrapping up the data structures chapter.",
+  "publicationDate": "2018-09-03",
+  "duration": "00:42:19",
+  "audioUrl": "https://s3-us-west-2.amazonaws.com/bookbytes/bb-014.mp3",
+  "audioLength": 20595370,
+  "guid": "390457da-bce4-578b-9c12-1131b811512d",
+  "hosts": [
+    "safia-abdalla",
+    "jen-luker",
+    "jason-staten",
+    "adam-garrett-harris"
+  ],
+  "tags": [
+    "the-imposters-handbook"
+  ],
+  "showNotes": "- [Eloquent JavaScript](http://eloquentjavascript.net/)\n- [Codemod](https://github.com/facebook/codemod)\n- [AST explorer](https://astexplorer.net/)\n- [eslint-plugin-react-native-a11y](https://github.com/FormidableLabs/eslint-plugin-react-native-a11y)\n- [Hash Table](https://en.wikipedia.org/wiki/Hash_table)\n- [Trie](https://en.wikipedia.org/wiki/Trie)\n- [Heap](https://en.wikipedia.org/wiki/Heap_(data_structure))\n- [Heapsort](https://en.wikipedia.org/wiki/Heapsort)\n- [Heapify All The Things With Heap Sort](https://medium.com/basecs/heapify-all-the-things-with-heap-sort-55ee1c93af82)\n- [Merge Sort](https://en.wikipedia.org/wiki/Merge_sort)\n- [Quicksort](https://en.wikipedia.org/wiki/Quicksort)\n- [Depth-first search](https://en.wikipedia.org/wiki/Depth-first_search)\n- [Breadth-first search](https://en.wikipedia.org/wiki/Breadth-first_search)\n- [Tarjan's strongly connected components algorithm](https://en.wikipedia.org/wiki/Tarjan%27s_strongly_connected_components_algorithm)\n"
+}

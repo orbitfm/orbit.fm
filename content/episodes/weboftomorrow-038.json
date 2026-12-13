@@ -1,0 +1,18 @@
+{
+  "name": "38: Storybook - Marie Laure Thuret",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 38,
+  "shortDescription": "Storybook is an interactive development & testing environment for React and React-Native UI components. Marie explains why it's useful and how they use it at Algolia.",
+  "publicationDate": "2017-07-24T00:00-07:00",
+  "duration": "00:23:25",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/2017-07-24-38.mp3",
+  "audioLength": 26318152,
+  "guid": "4b45093c-3ca6-5877-a858-5135da4ef0f3",
+  "hosts": [
+    "adam-garrett-harris"
+  ],
+  "guests": [
+    "marie-laure-thuret"
+  ],
+  "showNotes": "- [Storybook](https://github.com/storybooks/storybook)\n- [Marie's Talk at React Conf](https://www.youtube.com/watch?v=PF0Vi-iIyoo)\n\n>To be efficient when debugging, you need to produce a bug in the smallest environment possible to be sure you are not polluted by your other stuff.\n>\n>Marie Laure Thuret"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "6: Git and Github",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 6,
+  "shortDescription": "In which we talk about Git and Github.",
+  "publicationDate": "2015-10-06T00:00-07:00",
+  "duration": "00:15:14",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/2015-10-06-6.m4a",
+  "audioLength": 30418597,
+  "guid": "443e1a1f-5f25-51be-ad61-47e0da4cb39a",
+  "hosts": [
+    "adam-garrett-harris",
+    "riley-carasquillo"
+  ],
+  "showNotes": "- [Try Github](https://try.github.io)\n- [Pro Git Book](http://www.git-scm.com/book/en/v2)"
+}

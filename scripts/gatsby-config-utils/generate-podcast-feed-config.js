@@ -6,7 +6,7 @@ const generatePodcastFeedConfig = ({ index, name, title, categories }) => ({
   title,
   serialize: ({ query }) =>
     serializePodcastFeed({
-      podcast: query.allContentfulPodcast.edges[index].node,
+      podcast: query.allPodcast.nodes[index],
       siteMetadata: query.site.siteMetadata,
     }),
   output: `${name}/feed.rss`,
@@ -14,7 +14,7 @@ const generatePodcastFeedConfig = ({ index, name, title, categories }) => ({
   setup: ({ query }) =>
     setupPodcastFeed({
       siteMetadata: query.site.siteMetadata,
-      podcast: query.allContentfulPodcast.edges[index].node,
+      podcast: query.allPodcast.nodes[index],
       categories,
     }),
 });

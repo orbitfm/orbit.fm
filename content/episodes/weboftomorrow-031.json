@@ -1,0 +1,17 @@
+{
+  "name": "31: Product Management - Riley Carasquillo",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 31,
+  "shortDescription": "In which I talk with Riley Carasquillo, a product manager at HireVue about what product managers do, and how they interact with engineers.",
+  "publicationDate": "2017-01-09T00:00-07:00",
+  "duration": "00:19:52",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/2017-01-09-31.mp3",
+  "audioLength": 38315435,
+  "guid": "fb7b18f2-723a-5c21-bb03-0b61e6869f70",
+  "hosts": [
+    "adam-garrett-harris"
+  ],
+  "guests": [
+    "riley-carasquillo"
+  ]
+}

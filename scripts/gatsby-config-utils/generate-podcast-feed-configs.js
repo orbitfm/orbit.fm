@@ -16,19 +16,15 @@ const generatePodcastFeedConfigs = () => [
           fields: {
             slug: 'master',
           },
-          description: {
-            description: query.site.siteMetadata.description,
-          },
-          image: {
-            file: { url: query.site.siteMetadata.coverArt },
-          },
+          description: query.site.siteMetadata.description,
+          imageUrl: `https:${query.site.siteMetadata.coverArt}`,
         },
       }),
     serialize: ({ query }) =>
       serializePodcastFeed({
         podcast: {
-          episode: query.allContentfulPodcast.edges.reduce(
-            (a, { node }) => [...a, ...(node.episode || [])],
+          episodes: query.allPodcast.nodes.reduce(
+            (a, node) => [...a, ...(node.episodes || [])],
             []
           ),
         },

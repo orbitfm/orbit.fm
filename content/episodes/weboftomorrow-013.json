@@ -1,0 +1,16 @@
+{
+  "name": "13: Cross Platform Apps With Cordova",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 13,
+  "shortDescription": "In which we talk about how you can build cross platform apps using web technologies with Cordova/Phonegap.",
+  "publicationDate": "2015-12-03T00:00-07:00",
+  "duration": "00:14:55",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/2015-12-03-13.m4a",
+  "audioLength": 29740499,
+  "guid": "def745c5-73e3-5834-9594-86660a63e900",
+  "hosts": [
+    "adam-garrett-harris",
+    "riley-carasquillo"
+  ],
+  "showNotes": "- [Cordova](http://cordova.apache.org/)\n- [Ionic](http://ionicframework.com/)\n- [Meteor](https://www.meteor.com/)\n- [JQuery UI](http://jqueryui.com/)\n- [Adam's Video on Getting Started with Cordova](https://www.youtube.com/watch?v=W0jQUjNKNWY)\n- [Adam's post on How to Setup Remote Debugging in Phonegap](http://www.adamwadeharris.com/setup-remote-debugging-phonegap/)"
+}

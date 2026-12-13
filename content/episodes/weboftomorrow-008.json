@@ -1,0 +1,15 @@
+{
+  "name": "8: Grunt, Yeoman, and Bower",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 8,
+  "shortDescription": "In which we talk about some cool tools for JavaScript for task automation, scaffolding, and package management.",
+  "publicationDate": "2015-10-20T00:00-07:00",
+  "duration": "00:16:49",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/2015-10-20-8.m4a",
+  "audioLength": 33954782,
+  "guid": "50fafeaf-4fbd-5662-b1d3-5f33ef3e4d8d",
+  "hosts": [
+    "adam-garrett-harris",
+    "riley-carasquillo"
+  ]
+}

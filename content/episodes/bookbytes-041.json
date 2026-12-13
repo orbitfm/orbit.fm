@@ -1,0 +1,17 @@
+{
+  "name": "41: Seven Languages in Seven Weeks - Haskell",
+  "podcast": "bookbytes",
+  "episodeNumber": 41,
+  "shortDescription": "Jason has dipped in and out of Haskell over the years, Adam did very little of the problems, and Jason teaches Adam a lot about functional programming.",
+  "publicationDate": "2020-11-30",
+  "recordingDate": "2020-07-29",
+  "duration": "01:04:36",
+  "audioUrl": "https://bookbytes.s3-us-west-2.amazonaws.com/bb-041.mp3",
+  "audioLength": 31288616,
+  "guid": "db9d1a0b-651f-5ac2-aa0d-a7b9ebd98eb1",
+  "hosts": [
+    "jason-staten",
+    "adam-garrett-harris"
+  ],
+  "showNotes": "[Seven Languages in Seven Weeks](https://www.goodreads.com/book/show/7912517-seven-languages-in-seven-weeks)\n\n[Jason's Code](https://git.sr.ht/~statianzo/sevenlangs/tree/master/haskell)\n\n[Adam's Code](https://github.com/agarrharr/learning/tree/master/haskell/1-seven-languages-in-seven-weeks)\n\n[GHCI](https://en.wikipedia.org/wiki/Glasgow_Haskell_Compiler)\n\n[Hey Underscore, You're Doing It Wrong!](https://www.youtube.com/watch?v=m3svKOdZijA&feature=emb_title)\n\n[Strangeloop](https://www.thestrangeloop.com)"
+}

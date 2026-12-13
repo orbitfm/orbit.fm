@@ -4,22 +4,44 @@ Website for [orbit.fm](https://www.orbit.fm).
 
 ## Running
 
-Create a `.env` file with the following variables (replace with the real values). Only the first 2 are required to run the project. Check out [the wiki](https://github.com/orbitfm/orbit.fm/wiki) for a Contentful Access token you can use to develop locally.
-
-
-```
-CONTENTFUL_SPACE_ID=k9ajfiadv9aj
-CONTENTFUL_ACCESS_TOKEN=39kd99313kdkkad8fwe0xvmqv90213mv91238jk91298ijkqw073856kajsdv097
-GOOGLE_ANALYTICS_TRACKING_ID=UA-12345678-1
-PODCAST_REDIRECT_URL=https://dts.podtrac.com/redirect.mp3/
-```
-
-Then run:
-
 ```
 npm install
 npm run develop
 ```
+
+Two optional settings can go in a `.env` file:
+
+```
+GOOGLE_ANALYTICS_TRACKING_ID=UA-12345678-1
+PODCAST_REDIRECT_URL=https://dts.podtrac.com/redirect.mp3/
+```
+
+## Content
+
+All of the site's content lives in JSON files in [`content`](content), one directory per type:
+
+| Directory | What it holds |
+| --- | --- |
+| `content/podcasts` | The shows. |
+| `content/episodes` | Every episode of every show. |
+| `content/people` | Hosts and guests. |
+| `content/link-types` | The kinds of link a podcast or person can have (Twitter, RSS, ...) and their icons. |
+| `content/tags` | Tags an episode can list, such as the book it discusses. |
+| `content/images` | The images the JSON files point to. |
+
+A file's name is its id. Files refer to each other by that name without the extension, so an episode with `"podcast": "bookbytes"` and `"hosts": ["adam-garrett-harris"]` belongs to `content/podcasts/bookbytes.json` and is hosted by `content/people/adam-garrett-harris.json`. The file names of podcasts and people are also their URLs (`/bookbytes`, `/people/adam-garrett-harris`).
+
+Images are paths relative to the JSON file, like `"image": "../images/people/adam-garrett-harris.jpg"`.
+
+### Adding an episode
+
+Copy the latest episode of the show in `content/episodes` to a new file named after the show and episode number (`bookbytes-048.json`) and update its fields:
+
+- `episodeNumber` (with `season`, if the show has seasons) decides the episode's URL.
+- `publicationDate` is an ISO date (`2023-11-10`).
+- `duration` is `hh:mm:ss`, and `audioLength` is the size of the audio file in bytes.
+- `showNotes` is Markdown.
+- `guid` is how podcast apps tell episodes apart, so it must never change after an episode is published. Delete it from the copy: a new episode without one uses its URL. Leave the existing ones alone.
 
 ## Built with Gatsby
 

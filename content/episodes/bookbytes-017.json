@@ -1,0 +1,20 @@
+{
+  "name": "17: The Imposter's Handbook: Functional Programming and Databases",
+  "podcast": "bookbytes",
+  "episodeNumber": 17,
+  "shortDescription": "Safia talks about the four themes of functional programming, Jason tells us the difference between currying and partial application, Jason finds out that third normal form is not the most normal form. And Adam found out that BASE is the opposite of ACID.",
+  "publicationDate": "2018-11-21",
+  "duration": "00:56:38",
+  "audioUrl": "https://s3-us-west-2.amazonaws.com/bookbytes/bb-017.mp3",
+  "audioLength": 27466354,
+  "guid": "5bb414a6-d2f0-5acc-930a-68b19228b431",
+  "hosts": [
+    "safia-abdalla",
+    "jason-staten",
+    "adam-garrett-harris"
+  ],
+  "tags": [
+    "the-imposters-handbook"
+  ],
+  "showNotes": "[Professor Frisby's Mostly Adequate Guide to Functional Programming](https://github.com/MostlyAdequate/mostly-adequate-guide)\n\n[Scala Course](https://www.coursera.org/learn/progfun1)\n\n[The Haskell Book](https://www.goodreads.com/book/show/25587599-haskell-programming)\n\n[Rambda](https://ramdajs.com/)\n\n[Jason's Maybe implementation in JavaScript](https://gist.github.com/statianzo/efd733782dbf57b58c68cacab354159f)\n\n[Jepsen's database analyses](https://jepsen.io/analyses)\n\n[Quora - Is a monad really a monoid in the category of endofunctors?](https://www.quora.com/Is-a-monad-really-a-monoid-in-the-category-of-endofunctors)"
+}

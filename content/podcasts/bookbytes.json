@@ -1,0 +1,62 @@
+{
+  "name": "BookBytes",
+  "active": true,
+  "order": 1,
+  "shortDescription": "A book club for developers.",
+  "description": "BookBytes is a book club podcast for developers. Each episode the hosts discuss part of a book they've been reading. And they also chat with authors about their books. The books are about development, design, ethics, history, and soft skills. Sometimes there are tangents (also known as footnotes).",
+  "image": "../images/podcasts/bookbytes.png",
+  "primaryColor": "#235C80",
+  "secondaryColor": "#73B3DB",
+  "hosts": [
+    "adam-garrett-harris",
+    "jason-staten",
+    "megan-duclos"
+  ],
+  "subscriptionLinks": [
+    {
+      "name": "BookBytes RSS Link",
+      "url": "http://www.orbit.fm/bookbytes/feed.rss",
+      "linkType": "rss"
+    },
+    {
+      "name": "BookBytes iTunes Link",
+      "url": "https://itunes.apple.com/us/podcast/bookbytes/id1355549752",
+      "linkType": "itunes"
+    },
+    {
+      "name": "BookBytes Overcast",
+      "url": "https://overcast.fm/itunes1355549752/bookbytes",
+      "linkType": "overcast"
+    },
+    {
+      "name": "BookBytes Pocket Casts Link",
+      "url": "http://pca.st/3i24",
+      "linkType": "pocket-casts"
+    },
+    {
+      "name": "BookBytes Stitcher Link",
+      "url": "https://www.stitcher.com/podcast/orbitfm/bookbytes",
+      "linkType": "stitcher-logo"
+    },
+    {
+      "name": "BookBytes Google Play Link",
+      "url": "https://play.google.com/music/m/Iueixlpnez67lq3rekx7gg3mowq?t=BookBytes",
+      "linkType": "google-play"
+    },
+    {
+      "name": "BookBytes Spotify Link",
+      "url": "https://open.spotify.com/show/5LXQoCy3Cz0saBTDu9KLly",
+      "linkType": "spotify"
+    },
+    {
+      "name": "BookBytes YouTube Link",
+      "url": "https://www.youtube.com/channel/UCgO1vhFNUuYF3qPJLTjG5Ew",
+      "linkType": "youtube"
+    },
+    {
+      "name": "BookBytes Twitter",
+      "url": "https://twitter.com/BookBytesFM",
+      "linkType": "twitter"
+    }
+  ]
+}

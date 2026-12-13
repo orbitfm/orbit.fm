@@ -1,0 +1,21 @@
+{
+  "name": "12: The Imposter's Handbook: Machinery (and the Turbo Button)",
+  "podcast": "bookbytes",
+  "episodeNumber": 12,
+  "shortDescription": "The hosts talk about various types of machines from finite-state machines, pushdown machines, and turing machines, and then get distracted by retro computing and the turbo button.",
+  "publicationDate": "2018-08-06",
+  "duration": "00:40:59",
+  "audioUrl": "https://s3-us-west-2.amazonaws.com/bookbytes/bb-012.mp3",
+  "audioLength": 59036585,
+  "guid": "788fa97b-09df-588b-9c3f-574e0779af25",
+  "hosts": [
+    "safia-abdalla",
+    "jen-luker",
+    "jason-staten",
+    "adam-garrett-harris"
+  ],
+  "tags": [
+    "the-imposters-handbook"
+  ],
+  "showNotes": "- [Horton Hears a Who!](https://en.wikipedia.org/wiki/Horton_Hears_a_Who!)\n- [Animal House](https://en.wikipedia.org/wiki/Animal_House)\n- [Markov chain](https://en.wikipedia.org/wiki/Markov_chain)\n- [Law of large numbers](https://en.wikipedia.org/wiki/Law_of_large_numbers)\n- [Finite-state machine](https://en.wikipedia.org/wiki/Finite-state_machine)\n- [Jason's Code](https://github.com/statianzo/imposters/tree/master/src)\n- [Jason's Microwve finite-state machine](https://github.com/statianzo/imposters/blob/7014c9cf9aea74b21f7027995f193f48db6fcaf3/src/ch04_machinery/fsm.rs)\n- [Pushdown machine](https://en.wikipedia.org/wiki/Pushdown_automaton)\n- [Turing machine](https://en.wikipedia.org/wiki/Turing_machine)\n- [Turing completeness](https://en.wikipedia.org/wiki/Turing_completeness)\n- [Jason's Turing machine](https://github.com/statianzo/imposters/blob/7014c9cf9aea74b21f7027995f193f48db6fcaf3/src/ch04_machinery/turing.rs)\n- [Von Neumann architecture](https://en.wikipedia.org/wiki/Von_Neumann_architecture)\n- [Conway's Game of Life](https://en.wikipedia.org/wiki/Conway's_Game_of_Life)\n- [Turbo button](https://en.wikipedia.org/wiki/Turbo_button)\n- [WordPerfect](https://en.wikipedia.org/wiki/WordPerfect)\n- [Snake](https://en.wikipedia.org/wiki/Snake_(video_game_genre))"
+}

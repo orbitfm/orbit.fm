@@ -8,10 +8,10 @@ import Subscribe from '../components/Subscribe';
 import EpisodeListing from '../components/EpisodeListing';
 
 export default ({ data }) => {
-  const podcast = data.contentfulPodcast;
+  const podcast = data.podcast;
 
-  const episodes = podcast.episode
-    ? podcast.episode.sort((a, b) => {
+  const episodes = podcast.episodes
+    ? podcast.episodes.sort((a, b) => {
         if (a.publicationDate > b.publicationDate) {
           return -1;
         }
@@ -31,8 +31,8 @@ export default ({ data }) => {
         color={podcast.primaryColor}
         sidePanelChildren={
           <PodcastInfo
-            fluidImage={podcast.image.gatsbyImageData}
-            podcastDescription={podcast.description.description}
+            fluidImage={podcast.image.childImageSharp.gatsbyImageData}
+            podcastDescription={podcast.description}
             podcastName={podcast.name}
             podcastHosts={podcast.hosts}
             podcastPath={`/${podcast.fields.slug}`}
@@ -62,29 +62,30 @@ export default ({ data }) => {
 
 export const query = graphql`
   query PodcastQuery($id: String!) {
-    contentfulPodcast(id: { eq: $id }) {
+    podcast(id: { eq: $id }) {
       name
       shortDescription
-      description {
-        description
-      }
+      description
       image {
-        gatsbyImageData(
-          layout: FULL_WIDTH
-          placeholder: BLURRED
-          breakpoints: [80, 160, 320, 480, 640]
-          sizes: "(max-width: 320px) 100vw, 320px"
-        )
+        childImageSharp {
+          gatsbyImageData(
+            layout: FULL_WIDTH
+            placeholder: BLURRED
+            breakpoints: [80, 160, 320, 480, 640]
+            sizes: "(max-width: 320px) 100vw, 320px"
+          )
+        }
       }
       fields {
         slug
       }
       subscriptionLinks {
-        id
         url
         linkType {
           image {
-            gatsbyImageData(layout: FIXED, width: 40, placeholder: BLURRED)
+            childImageSharp {
+              gatsbyImageData(layout: FIXED, width: 40, placeholder: BLURRED)
+            }
           }
         }
       }
@@ -96,15 +97,17 @@ export const query = graphql`
           slug
         }
         image {
-          gatsbyImageData(
-            layout: FULL_WIDTH
-            placeholder: BLURRED
-            breakpoints: [25, 50, 100, 150, 200]
-            sizes: "(max-width: 100px) 100vw, 100px"
-          )
+          childImageSharp {
+            gatsbyImageData(
+              layout: FULL_WIDTH
+              placeholder: BLURRED
+              breakpoints: [25, 50, 100, 150, 200]
+              sizes: "(max-width: 100px) 100vw, 100px"
+            )
+          }
         }
       }
-      episode {
+      episodes {
         id
         name
         shortDescription
@@ -117,9 +120,6 @@ export const query = graphql`
         }
         podcast {
           name
-          description {
-            description
-          }
           fields {
             slug
           }

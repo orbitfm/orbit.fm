@@ -1,0 +1,16 @@
+{
+  "name": "20: The Command Line",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 20,
+  "shortDescription": "In which we talk about the command line, zsh, and cli apps.",
+  "publicationDate": "2016-02-25T00:00-07:00",
+  "duration": "00:15:27",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/2016-02-25-20.m4a",
+  "audioLength": 31793251,
+  "guid": "7d4f827d-4b45-5f29-833c-11b323f96de5",
+  "hosts": [
+    "adam-garrett-harris",
+    "riley-carasquillo"
+  ],
+  "showNotes": "- [zsh](https://en.wikipedia.org/wiki/Z_shell)\n- [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh)\n- [awesome-cli-apps](https://github.com/aharris88/awesome-cli-apps)\n- [the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line)\n- [awesome-shell](https://github.com/alebcay/awesome-shell)\n- [pageres-cli](https://github.com/sindresorhus/pageres-cli)\n- [is-up-cli](https://github.com/sindresorhus/is-up-cli)\n- [caniuse-cmd](https://github.com/sgentle/caniuse-cmd)"
+}
