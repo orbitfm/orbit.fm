@@ -25,8 +25,8 @@ const Subscribe = ({ links }) => {
     return null;
   }
   const simpleLinks = links.map(l => ({
-    id: l.id,
-    fixed: l.linkType.image.gatsbyImageData,
+    id: l.url,
+    fixed: l.linkType.image.childImageSharp.gatsbyImageData,
     link: l.url,
   }));
   return (

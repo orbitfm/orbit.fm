@@ -1,0 +1,21 @@
+{
+  "name": "15: The Imposter's Handbook: Advanced Algorithms and Compilation",
+  "podcast": "bookbytes",
+  "episodeNumber": 15,
+  "shortDescription": "They talk about some advanced algorithms, Safia goes on a tangent about Grace Hopper, and Jason made a compiler in Rust.",
+  "publicationDate": "2018-09-17",
+  "duration": "00:57:38",
+  "audioUrl": "https://s3-us-west-2.amazonaws.com/bookbytes/bb-015.mp3",
+  "audioLength": 27950114,
+  "guid": "c1644b84-be45-575a-a256-250a685381aa",
+  "hosts": [
+    "safia-abdalla",
+    "jen-luker",
+    "jason-staten",
+    "adam-garrett-harris"
+  ],
+  "tags": [
+    "the-imposters-handbook"
+  ],
+  "showNotes": "[Fibonacci number](https://en.wikipedia.org/wiki/Fibonacci_number)\n\n[Computation of fibonacci by rounding](https://en.wikipedia.org/wiki/Fibonacci_number#Computation_by_rounding)\n\n```\nphi = phi = (1 + Math.sqrt(5))/2\nfib = n => Math.pow(n, phi)/Math.sqrt(5)\n```\n\n[Greedy algorithm](https://en.wikipedia.org/wiki/Greedy_algorithm)\n\n[Heuristic](https://en.wikipedia.org/wiki/Heuristic)\n\n[Nearest neighbour algorithm](https://en.wikipedia.org/wiki/Nearest_neighbour_algorithm)\n\n[Job scheduler](https://en.wikipedia.org/wiki/Job_scheduler)\n\n[Interval scheduling](https://en.wikipedia.org/wiki/Interval_scheduling)\n\n[Bellman–Ford algorithm](https://en.wikipedia.org/wiki/Bellman%E2%80%93Ford_algorithm)\n\n[Dijkstra's algorithm](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm)\n\n[Bellman Ford in Rust](https://github.com/statianzo/imposters/blob/master/src/ch06_datastructures/graph.rs#L18-L36)\n\n[Where networking uses Bellman Ford over Dijkstra](https://www.quora.com/Why-is-Dijkstra-used-for-link-state-routing-and-Bellman-Ford-for-distance-vector-routing-Why-not-use-the-same)\n\n[Definition, Classification of computer programming languages](https://er.yuvayana.org/definition-classification-of-computer-programming-languages/)\n\n[LLVM Tutorial: Kaleidoscope](https://llvm.org/docs/tutorial/)\n\n[Jason streaming on Twitch](https://www.twitch.tv/videos/288916317)"
+}

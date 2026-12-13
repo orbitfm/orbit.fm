@@ -43,7 +43,10 @@ const PodcastInfo = ({
       <Link to={`/people/${h.fields.slug}`} key={h.id}>
         <Host>
           <HostImage>
-            <GatsbyImage image={h.image.gatsbyImageData} alt="" />
+            <GatsbyImage
+              image={h.image.childImageSharp.gatsbyImageData}
+              alt=""
+            />
           </HostImage>
           <p>{h.name}</p>
         </Host>

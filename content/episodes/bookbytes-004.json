@@ -1,0 +1,21 @@
+{
+  "name": "4: Apprenticeship Patterns Ch 5-7",
+  "podcast": "bookbytes",
+  "episodeNumber": 4,
+  "shortDescription": "We talked about drinking from the firehose, practicing the craft, building breakable toys, and reading (coding books,  Descartes, and Beowulf).",
+  "publicationDate": "2018-04-09T00:00-06:00",
+  "duration": "01:04:57",
+  "audioUrl": "https://s3-us-west-2.amazonaws.com/bookbytes/bb-004.mp3",
+  "audioLength": 93567493,
+  "guid": "aff484ea-fb03-5dce-b8af-fd17c2a23d71",
+  "hosts": [
+    "adam-garrett-harris",
+    "jason-staten",
+    "jen-luker",
+    "safia-abdalla"
+  ],
+  "tags": [
+    "apprenticeship-patterns"
+  ],
+  "showNotes": "- [Drinking from the Firehose from UHF](https://www.youtube.com/watch?v=IueMdK9I4Qg)\n- [Safia reading through Node source code](https://blog.safia.rocks/post/167198565657/node-module-deep-dive-querystring)\n- [Julia Evans](https://twitter.com/b0rk)\n- [jenluker.com](http://jenluker.com/)\n- [knittingcodemonkey.com](http://knittingcodemonkey.com/)\n- [codewars](https://www.codewars.com/)\n- [Project Euler](https://projecteuler.net/)\n- [Safia's blog post about Project Euler](https://blog.safia.rocks/post/170345949680/solving-a-problem-then-thinking-too-hard-about-how)\n- [Exercism](http://exercism.io/)\n- [K&R C Book](https://en.wikipedia.org/wiki/The_C_Programming_Language)\n- [The Mythical Man-Month](https://en.wikipedia.org/wiki/The_Mythical_Man-Month)\n- [Discourse on the Method](https://en.wikipedia.org/wiki/Discourse_on_the_Method)\n- [Beowulf](https://en.wikipedia.org/wiki/Beowulf)\n- [Beowulf episode of Star Trek](https://en.wikipedia.org/wiki/Heroes_and_Demons)\n- [Book Giveaway](https://www.orbit.fm/bookbytes/giveaway/)"
+}

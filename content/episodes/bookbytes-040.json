@@ -1,0 +1,17 @@
+{
+  "name": "40: Seven Languages in Seven Weeks - Clojure",
+  "podcast": "bookbytes",
+  "episodeNumber": 40,
+  "shortDescription": "Going through Clojure was an eye opening experience for Jason, and for Adam it’s intriguing, but the learning curve is very steep.",
+  "publicationDate": "2020-11-23",
+  "recordingDate": "2020-07-01",
+  "duration": "00:58:23",
+  "audioUrl": "https://bookbytes.s3-us-west-2.amazonaws.com/bb-040.mp3",
+  "audioLength": 28307414,
+  "guid": "c34b19ad-1548-5ad5-bf30-cd96cd47bd4b",
+  "hosts": [
+    "jason-staten",
+    "adam-garrett-harris"
+  ],
+  "showNotes": "[Seven Languages in Seven Weeks](https://www.goodreads.com/book/show/7912517-seven-languages-in-seven-weeks)\n\n[Jason’s Code](https://git.sr.ht/~statianzo/sevenlangs/tree/master/clojure)\n\n[Lisp](https://en.m.wikipedia.org/wiki/Lisp_%28programming_language%29)\n\n[Programming Clojure](https://www.goodreads.com/book/show/5853610-programming-clojure)\n\n[Leiningen](https://leiningen.org/)\n\n[Ant](https://en.m.wikipedia.org/wiki/Apache_Ant)\n\n[The Joy of Clojure](https://www.manning.com/books/the-joy-of-clojure-second-edition)\n\n[Scheme](https://en.m.wikipedia.org/wiki/Scheme_%28programming_language%29)\n\n[ClojureScript](https://clojurescript.org/)\n\n[Google Closure](https://en.m.wikipedia.org/wiki/Google_Closure_Tools)\n\n[The Little Schemer](https://www.goodreads.com/book/show/548914.The_Little_Schemer)\n\n[Par Edit](https://www.emacswiki.org/emacs/ParEdit)\n\n[Janet Language](https://janet-lang.org/)\n\n[Writing Macros](https://www.braveclojure.com/writing-macros/)\n"
+}

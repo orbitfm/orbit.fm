@@ -1,0 +1,21 @@
+{
+  "name": "28: Cracking the Coding Interview",
+  "podcast": "bookbytes",
+  "episodeNumber": 28,
+  "shortDescription": "Adam talks about how he has used the book to prepare for interviews, Safia talks about the Microsoft interview process, Jason tells a story about arguing in an interview, and they each talk about a problem they solved.",
+  "publicationDate": "2019-09-02",
+  "recordingDate": "2019-04-29",
+  "duration": "00:54:51",
+  "audioUrl": "https://s3-us-west-2.amazonaws.com/bookbytes/bb-028.mp3",
+  "audioLength": 26609602,
+  "guid": "4b6c6cab-41b8-5877-92bb-91c3b23c2e11",
+  "hosts": [
+    "safia-abdalla",
+    "adam-garrett-harris",
+    "jason-staten"
+  ],
+  "tags": [
+    "cracking-the-coding-interview"
+  ],
+  "showNotes": "[Cracking the Coding Interview](http://www.crackingthecodinginterview.com)\n\n[How to Turn Anxiety Into Excitement](https://www.theatlantic.com/video/index/485297/turn-anxiety-into-excitement/)\n\n[Langton's ant](https://en.wikipedia.org/wiki/Langton's_ant)\n\n[Suggest Book Ideas](https://github.com/orbitfm/bookbytes-book-ideas)"
+}

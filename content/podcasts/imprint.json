@@ -1,0 +1,19 @@
+{
+  "name": "Imprint",
+  "active": true,
+  "shortDescription": "A show where we read and talk about books that will hopefully leave an imprint on us and our lives.",
+  "description": "A show where we read and talk about books that will hopefully leave an imprint on us and our lives.",
+  "image": "../images/podcasts/imprint.jpg",
+  "primaryColor": "#6f5d45",
+  "hosts": [
+    "adam-garrett-harris",
+    "jonathan-caldwell"
+  ],
+  "subscriptionLinks": [
+    {
+      "name": "Imprint RSS Link",
+      "url": "http://www.orbit.fm/imprint/feed.rss",
+      "linkType": "rss"
+    }
+  ]
+}

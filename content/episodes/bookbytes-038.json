@@ -1,0 +1,17 @@
+{
+  "name": "38: Seven Languages in Seven Weeks - Scala",
+  "podcast": "bookbytes",
+  "episodeNumber": 38,
+  "shortDescription": "Adam loves how it supports functional and object-oriented programming, Jason said it would take a long time to really wrap his head around it, and Adam had a hard time installing and running it.",
+  "publicationDate": "2020-11-09",
+  "recordingDate": "2019-11-12",
+  "duration": "01:01:08",
+  "audioUrl": "https://bookbytes.s3-us-west-2.amazonaws.com/bb-038.mp3",
+  "audioLength": 29624827,
+  "guid": "d56fd187-a329-5066-8fd7-76289bc2f1bf",
+  "hosts": [
+    "jason-staten",
+    "adam-garrett-harris"
+  ],
+  "showNotes": "[Seven Languages in Seven Weeks](https://www.goodreads.com/book/show/7912517-seven-languages-in-seven-weeks)\n\n[Adam's Scala examples](https://github.com/agarrharr/learning/tree/master/scala/1-seven-languages-in-seven-weeks)\n\n[Jason's Scala examples](https://git.sr.ht/~statianzo/sevenlangs/tree/master/scala)\n\n[Implicit Conversions\n](https://docs.scala-lang.org/tour/implicit-conversions.html)\n\n[Understanding implicit in Scala](https://stackoverflow.com/questions/10375633/understanding-implicit-in-scala)"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "24: Code Girls: Part 2",
+  "podcast": "bookbytes",
+  "episodeNumber": 24,
+  "shortDescription": "Safia has a new job, they talk about how much they know or don't know about WWII, Safia talks about the disposability of the women, and they talk about women's pockets and things that remind them of Computer Science.",
+  "publicationDate": "2019-05-13",
+  "recordingDate": "2019-03-04",
+  "duration": "00:53:18",
+  "audioUrl": "https://s3-us-west-2.amazonaws.com/bookbytes/bb-024.mp3",
+  "audioLength": 25866332,
+  "guid": "c0b2bace-1742-52f9-aaca-33b21fc75ce5",
+  "hosts": [
+    "safia-abdalla",
+    "jason-staten",
+    "adam-garrett-harris",
+    "jen-luker"
+  ],
+  "tags": [
+    "code-girls"
+  ],
+  "showNotes": "[The Imitation Game Movie](https://www.imdb.com/title/tt2084970/)\n\n[Women's Pockets](https://pudding.cool/2018/08/pockets/)\n\n[Make it work, make it right, make it fast](http://wiki.c2.com/?MakeItWorkMakeItRightMakeItFast)\n\n[Technical Recruiting Is Broken](https://leerob.io/blog/technical-recruiting-is-broken/)"
+}

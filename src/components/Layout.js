@@ -4,16 +4,6 @@ import { StaticQuery, graphql, Link } from 'gatsby';
 import styled from '@emotion/styled';
 import Helmet from 'react-helmet';
 
-const Footer = styled.div`
-  text-align: right;
-  padding: 40px;
-  background-color: #222;
-
-  img {
-    margin-bottom: 0;
-  }
-`;
-
 const ListItem = styled.li`
   display: inline-block;
   margin: 0 1rem 0 0;
@@ -94,19 +84,6 @@ const Layout = ({ children, description }) => (
   >
     <Header description={description} />
     <div>{children}</div>
-    <Footer>
-      <a
-        href="https://www.contentful.com/"
-        rel="noopener noreferrer"
-        target="_blank"
-      >
-        <img
-          src="https://images.ctfassets.net/fo9twyrwpveg/7Htleo27dKYua8gio8UEUy/0797152a2d2f8e41db49ecbf1ccffdaa/PoweredByContentful_DarkBackground_MonochromeLogo.svg"
-          style={{ maxWidth: 100, width: '100%' }}
-          alt="Powered by Contentful"
-        />
-      </a>
-    </Footer>
   </div>
 );
 

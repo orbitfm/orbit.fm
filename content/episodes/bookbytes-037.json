@@ -1,0 +1,17 @@
+{
+  "name": "37: Seven Languages in Seven Weeks - Prolog",
+  "podcast": "bookbytes",
+  "episodeNumber": 37,
+  "shortDescription": "Adam remembered using Prolog in college, Jason felt like he had no what he was doing, Adam thought it was fun and mind bending, and Jason felt like writing a Sudoku solver was like having cheat mode on.",
+  "publicationDate": "2020-11-02",
+  "recordingDate": "2019-10-22",
+  "duration": "00:58:57",
+  "audioUrl": "https://bookbytes.s3-us-west-2.amazonaws.com/bb-037.mp3",
+  "audioLength": 28574400,
+  "guid": "a9eaa5c1-9b15-5e5d-ba49-859e139472f2",
+  "hosts": [
+    "jason-staten",
+    "adam-garrett-harris"
+  ],
+  "showNotes": "[Seven Languages in Seven Weeks](https://www.goodreads.com/book/show/7912517-seven-languages-in-seven-weeks)\n\n[Prolog](https://en.wikipedia.org/wiki/Prolog)\n\n[Tail recursion](https://en.wikipedia.org/wiki/Tail_call)\n\n[GNU Prolog](http://www.gprolog.org/)\n\n[Adventure in Prolog](https://www.goodreads.com/book/show/34680529-adventure-in-prolog)\n\n[Arity](https://en.wikipedia.org/wiki/Arity)\n\n[SWISH](https://swish.swi-prolog.org/example/examples.swinb)\n\n[SWI Prolog](https://www.swi-prolog.org)\n\n[Echo protocol](https://en.wikipedia.org/wiki/Echo_Protocol)\n\n[Gopher protocol](https://en.wikipedia.org/wiki/Gopher_%28protocol%29)\n\n[Lynx](https://en.wikipedia.org/wiki/Lynx_%28web_browser%29)\n\n[Jason's Gopher code](https://git.sr.ht/~statianzo/sevenlangs/tree/master/prolog/gopher.pl)\n\n[Adam's Code](https://github.com/agarrharr/learning/tree/master/prolog)\n\n[Spinning Dancer](https://en.wikipedia.org/wiki/Spinning_dancer)"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "0: Hello World",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 0,
+  "shortDescription": "In which we kick off the podcast.",
+  "publicationDate": "2015-08-25T00:00-07:00",
+  "duration": "00:16:42",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/2015-08-25-0.m4a",
+  "audioLength": 33245851,
+  "guid": "e7026662-01d5-55d0-90d9-c60e2b02cc5f",
+  "hosts": [
+    "adam-garrett-harris",
+    "riley-carasquillo"
+  ]
+}

@@ -1,9 +1,23 @@
 require('dotenv').config();
+const path = require('path');
 const generatePodcastFeedConfig = require('./scripts/gatsby-config-utils/generate-podcast-feed-config');
 const serializePodcastFeed = require('./scripts/gatsby-config-utils/serialize-podcast-feed');
 const setupPodcastFeed = require('./scripts/gatsby-config-utils/setup-podcast-feed');
 const query = require('./scripts/gatsby-config-utils/podcast-query');
 const topQuery = require('./scripts/gatsby-config-utils/podcast-top-query');
+
+const pascalCase = text =>
+  text.replace(/(^|[^a-zA-Z0-9]+)([a-zA-Z0-9])/g, (match, separator, char) =>
+    char.toUpperCase()
+  );
+
+const contentTypes = {
+  podcasts: `Podcast`,
+  episodes: `Episode`,
+  people: `Person`,
+  'link-types': `LinkType`,
+  tags: `Tag`,
+};
 
 module.exports = {
   // Keep URLs exactly as Gatsby 2 generated them (no forced trailing slash).
@@ -81,19 +95,14 @@ module.exports = {
                   fields: {
                     slug: 'master',
                   },
-                  description: {
-                    description: query.site.siteMetadata.description,
-                  },
-                  image: {
-                    file: { url: query.site.siteMetadata.coverArt },
-                  },
+                  description: query.site.siteMetadata.description,
                 },
               }),
             serialize: ({ query }) =>
               serializePodcastFeed({
                 podcast: {
-                  episode: query.allContentfulPodcast.edges.reduce(
-                    (a, { node }) => [...a, ...(node.episode || [])],
+                  episodes: query.allPodcast.nodes.reduce(
+                    (a, node) => [...a, ...(node.episodes || [])],
                     []
                   ),
                 },
@@ -127,10 +136,10 @@ module.exports = {
       },
     },
     {
-      resolve: `gatsby-source-contentful`,
+      resolve: `gatsby-source-filesystem`,
       options: {
-        spaceId: process.env.CONTENTFUL_SPACE_ID,
-        accessToken: process.env.CONTENTFUL_ACCESS_TOKEN,
+        path: `${__dirname}/content`,
+        name: `content`,
       },
     },
     // The plugin now fails the build without a tracking ID, so only load it
@@ -149,7 +158,17 @@ module.exports = {
     `gatsby-plugin-image`,
     `gatsby-transformer-sharp`,
     `gatsby-plugin-sharp`,
-    `gatsby-transformer-json`,
+    {
+      resolve: `gatsby-transformer-json`,
+      options: {
+        // Files in /content get a type named after their directory. Any other
+        // JSON (the transcripts) keeps the plugin's default naming.
+        typeName: ({ node, isArray }) =>
+          (node.sourceInstanceName === `content` &&
+            contentTypes[node.relativeDirectory]) ||
+          `${pascalCase(isArray ? node.name : path.basename(node.dir))}Json`,
+      },
+    },
     `gatsby-plugin-netlify`,
   ],
 };

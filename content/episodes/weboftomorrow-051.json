@@ -1,0 +1,19 @@
+{
+  "name": "51: Elm in Action with Richard Feldman",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 51,
+  "shortDescription": "Richard Feldman has spent years using and teaching Elm and wouldn't want to use anything else at this point. Learn about why he likes it so much and how you can learn from him and his new book, Elm in Action.",
+  "publicationDate": "2020-09-10",
+  "recordingDate": "2020-08-17",
+  "duration": "00:54:58",
+  "audioUrl": "https://weboftomorrow.s3.amazonaws.com/wot-051.mp3",
+  "audioLength": 26524093,
+  "guid": "49840509-9bf7-5f82-9884-c6637660edea",
+  "hosts": [
+    "adam-garrett-harris"
+  ],
+  "guests": [
+    "richard-feldman"
+  ],
+  "showNotes": "[Rtfeldman on Twitter](https://twitter.com/rtfeldman)\n\n[Elm in Action](https://www.manning.com/books/elm-in-action)\n\n[Aditya Siram (Deech)](https://github.com/deech)\n\n[CoffeeScript](https://coffeescript.org/)\n\n[Haskell](https://www.haskell.org/)\n\n[GHCJS](https://github.com/ghcjs/ghcjs)\n\n[React](https://reactjs.org/)\n\n[PureScript](https://www.purescript.org/)\n\n[Elm](https://elm-lang.org/)\n\n[David Nolen](https://twitter.com/swannodette)\n\n[ClojureScript](https://clojurescript.org/)\n\n[Om](https://youtu.be/ByNs9TG30E8)\n\n[42: Jake Lingwall - Author and Software Engineer](https://www.orbit.fm/weboftomorrow/42)\n\n[Tereza's chart library](https://package.elm-lang.org/packages/terezka/charts/latest/)\n\n[Elm Visualization](https://package.elm-lang.org/packages/gampleman/elm-visualization/latest/)\n\n[Edward Tufte](https://en.wikipedia.org/wiki/Edward_Tufte)\n\n[elm-lang.org/community](https://elm-lang.org/community)\n\n[Beginner Elm workshop](https://frontendmasters.com/courses/intro-elm/)\n\n[Advanced Elm workshop](https://frontendmasters.com/courses/advanced-elm/)\n\n[Richard Feldman on YouTube](https://www.youtube.com/results?search_query=richard+feldman)"
+}

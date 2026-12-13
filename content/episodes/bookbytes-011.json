@@ -1,0 +1,21 @@
+{
+  "name": "11: The Imposter's Handbook: Complexity and Lambda Calculus",
+  "podcast": "bookbytes",
+  "episodeNumber": 11,
+  "shortDescription": "Adam and Jen have new jobs, they talk about complexity in the real world vs academia, and then Safia and Adam get some real-time learning in lambda calculus.",
+  "publicationDate": "2018-07-24",
+  "duration": "01:03:56",
+  "audioUrl": "https://s3-us-west-2.amazonaws.com/bookbytes/bb-011.mp3",
+  "audioLength": 92079454,
+  "guid": "1bc88c42-f5e0-5fa7-bcb3-a614b9db9ec9",
+  "hosts": [
+    "safia-abdalla",
+    "jen-luker",
+    "jason-staten",
+    "adam-garrett-harris"
+  ],
+  "tags": [
+    "the-imposters-handbook"
+  ],
+  "showNotes": "- [Formidable](https://formidable.com/)\n- [Pluralsight](https://www.pluralsight.com/)\n- [Craftsman in book title on Twitter](https://twitter.com/sarahmei/status/990265064866308096)\n- [Bloom Filter](https://en.wikipedia.org/wiki/Bloom_filter)\n- [Bloom Filter at Medium](https://blog.medium.com/what-are-bloom-filters-1ec2a50c68ff)\n- [Monte Carlo algorithm](https://en.wikipedia.org/wiki/Monte_Carlo_algorithm)\n- [Decision Problem](https://en.wikipedia.org/wiki/Decision_problem)\n- [Combinatorial optimization](https://en.wikipedia.org/wiki/Combinatorial_optimization)\n- [Bin packing problem](https://en.wikipedia.org/wiki/Bin_packing_problem)\n- [Lambda calculus](https://en.wikipedia.org/wiki/Lambda_calculus)\n- [Functional programming](https://en.wikipedia.org/wiki/Functional_programming)\n- [Immediately-invoked function expression](https://en.wikipedia.org/wiki/Immediately-invoked_function_expression)\n- [Church encoding](https://en.wikipedia.org/wiki/Church_encoding)\n- [Galaxy brain](https://knowyourmeme.com/memes/expanding-brain)\n- [Gary Bernhardt's Lambda calculus (paid)](https://www.destroyallsoftware.com/screencasts/catalog/computing-by-constructing)\n- [Lambda Calculus in Rust's type system](https://gist.github.com/kyleheadley/af149f7452c8163667e2b047743a9e44)\n- [Lambda Calculus in Ruby](http://codon.com/programming-with-nothing)"
+}

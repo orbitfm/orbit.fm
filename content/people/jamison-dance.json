@@ -1,0 +1,22 @@
+{
+  "name": "Jamison Dance",
+  "image": "../images/people/jamison-dance.jpg",
+  "description": "Jamison Dance is a co-host of Soft Skills Engineering, an organizer of React Rally, and is an Engineering manager at Walmart Labs.",
+  "links": [
+    {
+      "name": "Jamison's Twitter",
+      "url": "https://twitter.com/jergason",
+      "linkType": "twitter"
+    },
+    {
+      "name": "Jamison's Website",
+      "url": "https://jamison.dance/",
+      "linkType": "website"
+    },
+    {
+      "name": "Soft Skills Engineering",
+      "url": "https://softskills.audio/",
+      "linkType": "podcast"
+    }
+  ]
+}

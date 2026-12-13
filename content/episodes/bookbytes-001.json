@@ -1,0 +1,21 @@
+{
+  "name": "1: Apprenticeship Patterns Intro",
+  "podcast": "bookbytes",
+  "episodeNumber": 1,
+  "shortDescription": "In this episode, we introduce the hosts, the podcast, and the first book we'll be reading, Apprenticeship Patterns.",
+  "publicationDate": "2018-03-05T00:00-07:00",
+  "duration": "00:09:15",
+  "audioUrl": "https://s3-us-west-2.amazonaws.com/bookbytes/bb-001.mp3",
+  "audioLength": 13344880,
+  "guid": "c79c40cd-65a3-58e4-84d6-3b3ad40373a3",
+  "hosts": [
+    "adam-garrett-harris",
+    "jason-staten",
+    "jen-luker",
+    "safia-abdalla"
+  ],
+  "tags": [
+    "apprenticeship-patterns"
+  ],
+  "showNotes": "Also, we're giving away <a href=\"https://www.orbit.fm/bookbytes/giveaway/\" target=\"_blank\" rel=\"noopener\">5 signed copies of the book at orbit.fm/bookbytes/giveaway</a>."
+}

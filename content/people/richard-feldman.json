@@ -1,0 +1,12 @@
+{
+  "name": "Richard Feldman",
+  "image": "../images/people/richard-feldman.jpg",
+  "description": "Richard Feldman is a software engineer at NoRedInk and a well-known member of the Elm community.",
+  "links": [
+    {
+      "name": "Richard's Twitter",
+      "url": "https://twitter.com/rtfeldman",
+      "linkType": "twitter"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "16: The Imposter's Handbook: Software Design Patterns and Software Design Principles",
+  "podcast": "bookbytes",
+  "episodeNumber": 16,
+  "shortDescription": "Safia finds out that she already knew some of the design patterns, but not the name, Adam is confused about the fascade pattern, they talk about DRY, YAGNI, and they get into TDD, and a bit of the Unix philosophy.",
+  "publicationDate": "2018-10-22",
+  "duration": "00:44:43",
+  "audioUrl": "https://s3-us-west-2.amazonaws.com/bookbytes/bb-016.mp3",
+  "audioLength": 21748894,
+  "guid": "5c43a216-db3b-5041-9180-517a36f42a0c",
+  "hosts": [
+    "safia-abdalla",
+    "jen-luker",
+    "jason-staten",
+    "adam-garrett-harris"
+  ],
+  "tags": [
+    "the-imposters-handbook"
+  ],
+  "showNotes": "[Learning JavaScript Design Patterns by Addy Osmani](https://addyosmani.com/resources/essentialjsdesignpatterns/book/)\n\n[Design Patterns by the Gang of Four](https://en.wikipedia.org/wiki/Design_Patterns)\n\n[Flyweight in games](http://gameprogrammingpatterns.com/flyweight.html)\n\n[Composite Pattern](https://en.wikipedia.org/wiki/Composite_pattern)\n\n[Adapter Pattern](https://en.wikipedia.org/wiki/Adapter_pattern)\n\n[Bridge Pattern](https://en.wikipedia.org/wiki/Bridge_pattern)\n\n[Facade Pattern](https://en.wikipedia.org/wiki/Facade_pattern)\n\n[You aren't gonna need it (YAGNI)](https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it)\n\n[Memento Pattern](https://en.wikipedia.org/wiki/Memento_pattern)\n\n[DRY](https://en.wikipedia.org/wiki/Don't_repeat_yourself)\n\n[Test-driven development (TDD)](https://en.wikipedia.org/wiki/Test-driven_development)\n\n[The Wrong Abstraction](https://www.sandimetz.com/blog/2016/1/20/the-wrong-abstraction)\n\n[Separation of concerns](https://en.wikipedia.org/wiki/Separation_of_concerns)\n\n[Do One Thing and Do It Well](https://en.wikipedia.org/wiki/Unix_philosophy#Do_One_Thing_and_Do_It_Well)\n\n[Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy)\n\n[Law of Demeter](https://en.wikipedia.org/wiki/Law_of_Demeter)\n\n[Code Smell](https://en.wikipedia.org/wiki/Code_smell)\n\n[Dependency injection](https://en.wikipedia.org/wiki/Dependency_injection)\n\n[Inversion of Control](https://en.wikipedia.org/wiki/Inversion_of_control)"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "36: ES6 - Aaron Frost",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 36,
+  "shortDescription": "Aaron Frost and I talk about ES6, a little bit of the history, some of our favorite features, and he explains the benefits of maps and sets.",
+  "publicationDate": "2017-03-27T00:00-07:00",
+  "duration": "00:19:33",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/2017-03-27-36.mp3",
+  "audioLength": 38006237,
+  "guid": "4dbf30c5-86ce-5c0d-ae90-c8504119f572",
+  "hosts": [
+    "adam-garrett-harris"
+  ],
+  "guests": [
+    "aaron-frost"
+  ],
+  "showNotes": "- [Aaron Frost on Twitter](https://twitter.com/aaronfrost)\n- [ES6 Compatibility Table](https://kangax.github.io/compat-table/es6/)"
+}

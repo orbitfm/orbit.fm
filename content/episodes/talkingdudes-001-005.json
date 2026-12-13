@@ -1,0 +1,17 @@
+{
+  "name": "5: The Bro Show",
+  "podcast": "talkingdudes",
+  "season": 1,
+  "episodeNumber": 5,
+  "shortDescription": "In which we talk about Jonathan's short lived dream of becoming a radio DJ.",
+  "publicationDate": "2015-06-04T00:00-07:00",
+  "duration": "01:09:24",
+  "audioUrl": "https://s3.amazonaws.com/talkingdudes/2015-06-04-5.mp3",
+  "audioLength": 66641854,
+  "guid": "c02c39d0-9d61-53f8-8b1f-cef95f0c0c37",
+  "hosts": [
+    "adam-garrett-harris",
+    "jonathan-caldwell"
+  ],
+  "showNotes": "Picks:\n\n- [Flycut](https://itunes.apple.com/us/app/flycut-clipboard-manager/id442160987)- Adam\n- [Das Keyboard](http://www.amazon.com/gp/product/B00JKQSGWE)- Adam\n- [The Martian](http://amzn.to/1eSqgbi)- Adam\n- [Zappos](http://www.zappos.com/)- Jonathan"
+}

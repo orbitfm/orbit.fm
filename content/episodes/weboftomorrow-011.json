@@ -1,0 +1,16 @@
+{
+  "name": "11: D3.js",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 11,
+  "shortDescription": "In which we talk about D3.js and how it's useful for data visualization and visual storytelling on the web.",
+  "publicationDate": "2015-11-19T00:00-07:00",
+  "duration": "00:15:33",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/2015-11-19-11.m4a",
+  "audioLength": 30782037,
+  "guid": "36d14aed-56b3-52ae-ae37-34337bce25c7",
+  "hosts": [
+    "adam-garrett-harris",
+    "riley-carasquillo"
+  ],
+  "showNotes": "- [d3js.org](http://d3js.org/)\n- [Constellations of Directors and Their Stars](http://www.nytimes.com/newsgraphics/2013/09/07/director-star-chart/)\n- [Interactive Data Visualization for the Web](http://chimera.labs.oreilly.com/books/1230000000345)\n- [Utah D3.js meetup](http://www.meetup.com/Utah-d3-js/)"
+}

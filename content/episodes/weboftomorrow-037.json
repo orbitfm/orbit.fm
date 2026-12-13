@@ -1,0 +1,18 @@
+{
+  "name": "37: Open Source Licenses - Mike Linksvayer",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 37,
+  "shortDescription": "Why should you care about licenses? Mike Linksvayer talks about free and open source licenses, some of the legal issues behind them, and why you should pay attention to them.",
+  "publicationDate": "2017-05-22T00:00-07:00",
+  "duration": "00:44:11",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/2017-05-22-37.mp3",
+  "audioLength": 85609184,
+  "guid": "ee558386-cbe2-5040-b3d9-0bbb1ea2cc46",
+  "hosts": [
+    "adam-garrett-harris"
+  ],
+  "guests": [
+    "mike-linksvayer"
+  ],
+  "showNotes": "- [Mike Linksvayer's Wikipedia page](https://en.wikipedia.org/wiki/Mike_Linksvayer)\n- [Mike Linksvayer's Twitter](https://twitter.com/mlinksva)\n- [Mike Linksvayer's blog](http://gondwanaland.com/mlog/)\n- [The Legal Side of Open Source](https://opensource.guide/legal/)\n- [ChooseALicense.com](https://github.com/github/choosealicense.com)\n- [Balanced Employee IP Agreement](https://github.com/github/balanced-employee-ip-agreement)\n- [Open Source Licenses](https://opensource.org/licenses)\n- [Free Software Licenses](https://www.gnu.org/licenses/)"
+}

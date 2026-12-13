@@ -1,0 +1,18 @@
+{
+  "name": "32: Preact Habitat",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 32,
+  "shortDescription": "In which I talk with Zouhir Chahoud, the creator of Preact Habitat.",
+  "publicationDate": "2017-02-06T00:00-07:00",
+  "duration": "00:23:56",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/2017-02-06-32.mp3",
+  "audioLength": 46358051,
+  "guid": "1d37e6c9-48e6-5ecd-9b3f-fd12d78a3200",
+  "hosts": [
+    "adam-garrett-harris"
+  ],
+  "guests": [
+    "zouhir-chahoud"
+  ],
+  "showNotes": "- [Preact](https://preactjs.com/)\n- [Preact Habitat](https://github.com/zouhir/preact-habitat)\n- [Preact Custom Element](https://github.com/bspaulding/preact-custom-element)\n- [Preact Slack Channel](https://preact-slack.now.sh/)"
+}

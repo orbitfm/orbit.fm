@@ -1,0 +1,16 @@
+{
+  "name": "21: Katas and codewars",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 21,
+  "shortDescription": "In which we talk about how to practice your skills with katas on codewars and other sites.",
+  "publicationDate": "2016-03-11T00:00-07:00",
+  "duration": "00:13:19",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/2016-03-11-21.m4a",
+  "audioLength": 27617808,
+  "guid": "7fdc0c81-05a2-58ba-bb47-95756bd56b5c",
+  "hosts": [
+    "adam-garrett-harris",
+    "riley-carasquillo"
+  ],
+  "showNotes": "- [Leonard Nimoy - The Ballad of Bilbo Baggins](https://www.youtube.com/watch?v=AGF5ROpjRAU)\n- [codewars](http://www.codewars.com/)\n- [CodeChef](https://www.codechef.com/)\n- [CodeCombat](http://codecombat.com/)\n- [CodeCombat on Github](https://github.com/codecombat/codecombat)\n- [Elevator Saga](http://play.elevatorsaga.com/)"
+}

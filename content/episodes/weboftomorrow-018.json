@@ -1,0 +1,16 @@
+{
+  "name": "18: JSON and Firebase",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 18,
+  "shortDescription": "In which we talk about the JSON data format, and Firebase, a real-time, NoSQL database.",
+  "publicationDate": "2016-02-05T00:00-07:00",
+  "duration": "00:15:58",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/2016-02-05-18.m4a",
+  "audioLength": 32977718,
+  "guid": "9b41e644-295c-5e8f-89b1-3bc692a09c9b",
+  "hosts": [
+    "adam-garrett-harris",
+    "riley-carasquillo"
+  ],
+  "showNotes": "- [JSON](http://json.org/)\n- [Firebase](https://www.firebase.com/)\n- [postman](http://www.getpostman.com/)\n- [Paw](https://luckymarmot.com/paw)"
+}

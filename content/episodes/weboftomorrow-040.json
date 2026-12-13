@@ -1,0 +1,18 @@
+{
+  "name": "40: Emotion - Kye Hohenberger",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 40,
+  "shortDescription": "Kye Hohenberger is the creator of Emotion, a high performance, lightweight css-in-js library. He talks about the benefits of CSS-in-JS and of emotion in particular.",
+  "publicationDate": "2017-08-21T00:00-07:00",
+  "duration": "00:48:15",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/2017-08-21-40.mp3",
+  "audioLength": 33545092,
+  "guid": "1ac45c32-ae4b-55a7-9a0e-db9a940b032d",
+  "hosts": [
+    "adam-garrett-harris"
+  ],
+  "guests": [
+    "kye-hohenberger"
+  ],
+  "showNotes": "- [Kye's Tweet](https://twitter.com/tkh44/status/887412117456003076)\n- [A Unified Styling Language by Mark Dalgleish](https://medium.com/seek-blog/a-unified-styling-language-d0c208de2660)\n- [Emotion on Github](https://github.com/tkh44/emotion)\n- [Blog Post on Emotion](https://medium.com/@tkh44/emotion-ad1c45c6d28b)\n- [Blog Post on Emotion 7](https://medium.com/@tkh44/emotion-7-7ef119c45869)\n- [Marian Call](http://mariancall.com/)\n- [Good Morning Moon Music Video](https://www.youtube.com/watch?v=ab2_7WQzulA)"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "44: Soonish",
+  "podcast": "bookbytes",
+  "episodeNumber": 44,
+  "shortDescription": "Adam really wants cheap access to space, Jason really wants augmented reality, and they talk about other things that may or may not happen in the future.",
+  "publicationDate": "2021-11-15",
+  "recordingDate": "2021-09-06",
+  "duration": "00:54:27",
+  "audioUrl": "https://bookbytes.s3.us-west-2.amazonaws.com/bb-044.mp3",
+  "audioLength": 78626766,
+  "guid": "22b62f1d-5a95-5e39-86e3-9b8d648e939b",
+  "hosts": [
+    "jason-staten",
+    "adam-garrett-harris"
+  ],
+  "showNotes": "[Soonish](https://www.amazon.com/Soonish-Emerging-Technologies-Improve-Everything/dp/0399563822)\n\n[XKCD - Tasks](https://xkcd.com/1425/)\n\n[Morevec's Paradox](https://en.wikipedia.org/wiki/Moravec%27s_paradox)\n\n[Lidar](https://en.wikipedia.org/wiki/Lidar)\n\n[ARKit](https://developer.apple.com/documentation/arkit)\n\n[Dice by PCalc](https://www.pcalc.com/dice/)\n\n[Pokémon Go](https://en.wikipedia.org/wiki/Pokémon_Go)"
+}

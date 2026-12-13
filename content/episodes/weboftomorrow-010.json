@@ -1,0 +1,16 @@
+{
+  "name": "10: Functions",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 10,
+  "shortDescription": "In which we talk about functions in JavaScript and how powerful they are.",
+  "publicationDate": "2015-10-29T00:00-07:00",
+  "duration": "00:26:00",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/2015-10-29-10.m4a",
+  "audioLength": 50618197,
+  "guid": "b1d0fcdf-1f9b-5b37-a934-156b0518c05f",
+  "hosts": [
+    "adam-garrett-harris",
+    "riley-carasquillo"
+  ],
+  "showNotes": "- [JavaScript Path](https://github.com/javascript-society/javascript-path)"
+}

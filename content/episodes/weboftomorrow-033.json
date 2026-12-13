@@ -1,0 +1,18 @@
+{
+  "name": "33: WeVyte and React Native",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 33,
+  "shortDescription": "In which I talk with Blaine Farr, the founder of WeVyte about his app and React Native.",
+  "publicationDate": "2017-02-20T00:00-07:00",
+  "duration": "00:16:29",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/2017-02-20-33.mp3",
+  "audioLength": 31873679,
+  "guid": "cda67727-212c-53d4-9d1f-13e47cbd8959",
+  "hosts": [
+    "adam-garrett-harris"
+  ],
+  "guests": [
+    "blaine-farr"
+  ],
+  "showNotes": "- [Blaine Farr](https://twitter.com/blainefarr)\n- [WeVyte](http://Wevyte.com)\n- [Link to app](http://wevyte.com/)"
+}

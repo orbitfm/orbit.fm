@@ -139,7 +139,7 @@ const ConnectedTimestamp = connect(null, {
 })(Timestamp);
 
 export default ({ data }) => {
-  const episode = data.contentfulEpisode;
+  const episode = data.episode;
   const transcript = data.transcriptsJson && data.transcriptsJson.transcript;
   const transcriptsLink =
     'https://github.com/orbitfm/orbit.fm/tree/main/transcripts';
@@ -149,8 +149,8 @@ export default ({ data }) => {
   const hostsImages =
     episode && episode.hosts
       ? episode.hosts.reduce((res, h) => {
-          if (h.image && h.image.gatsbyImageData && h.name) {
-            res[h.name] = h.image.gatsbyImageData;
+          if (h.image && h.image.childImageSharp.gatsbyImageData && h.name) {
+            res[h.name] = h.image.childImageSharp.gatsbyImageData;
           }
           return res;
         }, {})
@@ -169,8 +169,8 @@ export default ({ data }) => {
         color={episode.podcast.primaryColor}
         sidePanelChildren={
           <PodcastInfo
-            fluidImage={episode.podcast.image.gatsbyImageData}
-            podcastDescription={episode.podcast.description.description}
+            fluidImage={episode.podcast.image.childImageSharp.gatsbyImageData}
+            podcastDescription={episode.podcast.description}
             podcastName={episode.podcast.name}
             podcastHosts={episode.podcast.hosts}
             podcastPath={`/${episode.podcast.fields.slug}`}
@@ -279,7 +279,7 @@ export const query = graphql`
     $podcastName: String
     $episodeNumber: String
   ) {
-    contentfulEpisode(id: { eq: $id }) {
+    episode(id: { eq: $id }) {
       name
       season
       episodeNumber
@@ -292,7 +292,9 @@ export const query = graphql`
         id
         name
         image {
-          gatsbyImageData(layout: FIXED, width: 40, placeholder: BLURRED)
+          childImageSharp {
+            gatsbyImageData(layout: FIXED, width: 40, placeholder: BLURRED)
+          }
         }
         fields {
           slug
@@ -310,23 +312,24 @@ export const query = graphql`
         name
         primaryColor
         shortDescription
-        description {
-          description
-        }
+        description
         image {
-          gatsbyImageData(
-            layout: FULL_WIDTH
-            placeholder: BLURRED
-            breakpoints: [80, 160, 320, 480, 640]
-            sizes: "(max-width: 320px) 100vw, 320px"
-          )
+          childImageSharp {
+            gatsbyImageData(
+              layout: FULL_WIDTH
+              placeholder: BLURRED
+              breakpoints: [80, 160, 320, 480, 640]
+              sizes: "(max-width: 320px) 100vw, 320px"
+            )
+          }
         }
         subscriptionLinks {
-          id
           url
           linkType {
             image {
-              gatsbyImageData(layout: FIXED, width: 40, placeholder: BLURRED)
+              childImageSharp {
+                gatsbyImageData(layout: FIXED, width: 40, placeholder: BLURRED)
+              }
             }
           }
         }
@@ -337,12 +340,14 @@ export const query = graphql`
           id
           name
           image {
-            gatsbyImageData(
-              layout: FULL_WIDTH
-              placeholder: BLURRED
-              breakpoints: [25, 50, 100, 150, 200]
-              sizes: "(max-width: 100px) 100vw, 100px"
-            )
+            childImageSharp {
+              gatsbyImageData(
+                layout: FULL_WIDTH
+                placeholder: BLURRED
+                breakpoints: [25, 50, 100, 150, 200]
+                sizes: "(max-width: 100px) 100vw, 100px"
+              )
+            }
           }
           fields {
             slug

@@ -1,0 +1,21 @@
+{
+  "name": "13: The Imposter's Handbook: Big O and Data Structures",
+  "podcast": "bookbytes",
+  "episodeNumber": 13,
+  "shortDescription": "They go over big O and data structures, Jason and Safia have a vulcan mind meld over Timsort, and Adam almost went down a rabbit trail of YouTube videos.",
+  "publicationDate": "2018-08-20",
+  "duration": "00:46:47",
+  "audioUrl": "https://s3-us-west-2.amazonaws.com/bookbytes/bb-013.mp3",
+  "audioLength": 22740316,
+  "guid": "35a2ee46-0d66-50bc-8263-88ab0f0a7237",
+  "hosts": [
+    "safia-abdalla",
+    "jen-luker",
+    "jason-staten",
+    "adam-garrett-harris"
+  ],
+  "tags": [
+    "the-imposters-handbook"
+  ],
+  "showNotes": "- [Announcing the Second Edition of \"Refactoring\"](https://martinfowler.com/articles/201803-refactoring-2nd-ed.html)\n- [Big O notation](https://en.wikipedia.org/wiki/Big_O_notation)\n- [Timsort](https://en.wikipedia.org/wiki/Timsort)\n- [Timsort article on Hacker Noon](https://hackernoon.com/timsort-the-fastest-sorting-algorithm-youve-never-heard-of-36b28417f399)\n- [Numberphile video - \"ASTOUNDING: 1 + 2 + 3 + 4 + 5 + ... = -1/12\"](https://www.youtube.com/watch?v=w-I6XTVZXww)"
+}

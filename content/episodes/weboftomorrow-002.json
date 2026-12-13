@@ -1,0 +1,15 @@
+{
+  "name": "2: JavaScript, HTML, and CSS",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 2,
+  "shortDescription": "In which we talk about JavaScript, HTML, CSS, libraries, and frameworks.",
+  "publicationDate": "2015-09-22T00:00-07:00",
+  "duration": "00:17:08",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/2015-09-22-2.m4a",
+  "audioLength": 33704707,
+  "guid": "b12d69e9-7518-5daf-a6b1-6d7de83b859b",
+  "hosts": [
+    "adam-garrett-harris",
+    "riley-carasquillo"
+  ]
+}

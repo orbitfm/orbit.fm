@@ -1,0 +1,15 @@
+{
+  "name": "3: Content Management Systems",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 3,
+  "shortDescription": "In which we talk about what the heck content management systems are and what they're good for. Some examples are Wordpress, Squarespace, Ghost, and Jekyll.",
+  "publicationDate": "2015-09-24T00:00-07:00",
+  "duration": "00:13:13",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/2015-09-24-3.m4a",
+  "audioLength": 26371867,
+  "guid": "615c783e-777d-5965-ab75-b85bb5a20a84",
+  "hosts": [
+    "adam-garrett-harris",
+    "riley-carasquillo"
+  ]
+}

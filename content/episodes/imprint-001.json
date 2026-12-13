@@ -1,0 +1,20 @@
+{
+  "name": "Surprised by Joy",
+  "podcast": "imprint",
+  "episodeNumber": 1,
+  "shortDescription": "Adam and Jonathan dig into C. S. Lewis' Journey to find Joy.",
+  "publicationDate": "2020-04-15",
+  "recordingDate": "2019-09-24",
+  "duration": "00:52:31",
+  "audioUrl": "https://imprint-podcast.s3-us-west-2.amazonaws.com/imprint-001.mp3",
+  "audioLength": 25690523,
+  "guid": "95f96100-4e2e-5a97-8834-220fc8ef0b86",
+  "hosts": [
+    "adam-garrett-harris",
+    "jonathan-caldwell"
+  ],
+  "tags": [
+    "surprised-by-joy"
+  ],
+  "showNotes": "[Surprised by Joy](https://en.wikipedia.org/wiki/Surprised_by_Joy)"
+}

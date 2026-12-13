@@ -1,0 +1,19 @@
+{
+  "name": "25: Hero's Journey - Ole André - Creator of Frida",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 25,
+  "shortDescription": "Frida is a dynamic instrumentation toolkit for developers that can help you with reverse engineering  and security researching.",
+  "publicationDate": "2016-05-30T00:00-07:00",
+  "duration": "00:25:37",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/2016-05-30-25.mp3",
+  "audioLength": 49402008,
+  "guid": "8bfe885b-a5a8-51f8-a56f-18245c414e0d",
+  "hosts": [
+    "adam-garrett-harris",
+    "riley-carasquillo"
+  ],
+  "guests": [
+    "ole-andre"
+  ],
+  "showNotes": "- [Ole André Vadla Ravnås](https://github.com/oleavr)\n- [Frida](https://github.com/frida/frida)\n- [NowSecure](https://www.nowsecure.com/)\n- [Captain Comic](https://en.wikipedia.org/wiki/Captain_Comic)\n- [Demo Scene](http://www.pouet.net/)"
+}

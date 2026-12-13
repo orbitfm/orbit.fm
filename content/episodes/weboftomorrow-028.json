@@ -1,0 +1,19 @@
+{
+  "name": "28: Hero's Journey - James Stewart - Developer",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 28,
+  "shortDescription": "In which we talk with James Stewart a developer and team lead at Domo, and co-organizer of the Utah d3.js meetup group.",
+  "publicationDate": "2016-07-11T00:00-07:00",
+  "duration": "00:34:01",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/2016-07-11-28.mp3",
+  "audioLength": 32522335,
+  "guid": "891359b0-e82a-5c80-95e2-5cc763b570aa",
+  "hosts": [
+    "adam-garrett-harris",
+    "riley-carasquillo"
+  ],
+  "guests": [
+    "james-stewart"
+  ],
+  "showNotes": "- [Domo](https://www.domo.com)\n- [Utah d3.js Meetup](http://www.meetup.com/Utah-d3-js/)\n- [Luggable Computer](https://en.wikipedia.org/wiki/Portable_computer)\n- [TI-83](https://en.wikipedia.org/wiki/TI-83_series)\n- [HTML For Dummies](https://www.amazon.com/HTML-Dummmies-1st-Ed-Tittel/dp/1568843305)\n- [Web scraping](https://en.wikipedia.org/wiki/Web_scraping)"
+}

@@ -1,49 +1,43 @@
 const podcastTopQuery = `
   {
-    allContentfulPodcast(filter: { active: { eq: true } } sort: { name: ASC }) {
-      edges {
-        node {
+    allPodcast(filter: { active: { eq: true } }, sort: { name: ASC }) {
+      nodes {
+        id
+        name
+        description
+        image {
+          publicURL
+        }
+        fields {
+          slug
+        }
+        episodes {
           id
+          guid
+          episodeNumber
+          audioUrl
           name
-          description {
-            description
-          }
+          shortDescription
+          publicationDate
+          audioLength
+          duration
           image {
-            file {
-              url
-            }
+            publicURL
+          }
+          hosts {
+            name
           }
           fields {
-            slug
+            showNotesFormatted
+            path
           }
-          episode {
-            id
-            contentful_id
-            spaceId
-            episodeNumber
-            audioUrl
+          podcast {
             name
-            shortDescription
-            publicationDate
-            audioLength
-            duration
-            hosts {
-              name
+            image {
+              publicURL
             }
             fields {
-              showNotesFormatted
-              path
-            }
-            podcast {
-              name
-              image {
-                file {
-                  url
-                }
-              }
-              fields {
-                slug
-              }
+              slug
             }
           }
         }

@@ -51,16 +51,5 @@ export const query = graphql`
         description
       }
     }
-    allContentfulPodcast(filter: { active: { eq: true } }) {
-      edges {
-        node {
-          id
-          name
-          fields {
-            slug
-          }
-        }
-      }
-    }
   }
 `;

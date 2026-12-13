@@ -1,0 +1,17 @@
+{
+  "name": "1: Hello World",
+  "podcast": "talkingdudes",
+  "season": 1,
+  "episodeNumber": 1,
+  "shortDescription": "In which we kick off the podcast that has no name yet.",
+  "publicationDate": "2015-04-30T00:00-07:00",
+  "duration": "01:08:27",
+  "audioUrl": "https://s3.amazonaws.com/talkingdudes/2015-04-30-1.mp3",
+  "audioLength": 65727361,
+  "guid": "6023f2a1-43c7-59dc-b4fa-6fb9d62f628e",
+  "hosts": [
+    "adam-garrett-harris",
+    "jonathan-caldwell"
+  ],
+  "showNotes": "Picks:\n\n- [0h h1](http://0hh1.com/)- Adam\n- [fighting-game](https://github.com/aharris88/fighting-game)- Adam\n- [Powershell](http://en.wikipedia.org/wiki/Windows_PowerShell)- Jonathan\n- [Bates Motel](http://en.wikipedia.org/wiki/Bates_Motel_(TV_series))- Jonathan\n- [Doctor Who](http://en.wikipedia.org/wiki/Doctor_Who)- Jonathan"
+}

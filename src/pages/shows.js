@@ -28,18 +28,21 @@ const Shows = ({ data }) => (
   <Layout>
     <Page title="Shows" headTitle="Shows">
       <Listing>
-        {data.allContentfulPodcast.edges.map(({ node }) => (
+        {data.allPodcast.edges.map(({ node }) => (
           <Item key={node.id}>
             <ImageContainer>
               <Link to={`/${node.fields.slug}`}>
-                <GatsbyImage image={node.image.gatsbyImageData} alt="" />
+                <GatsbyImage
+                  image={node.image.childImageSharp.gatsbyImageData}
+                  alt=""
+                />
               </Link>
             </ImageContainer>
             <div>
               <Link to={`/${node.fields.slug}`}>
                 <h2>{node.name}</h2>
               </Link>
-              <p>{node.description.description}</p>
+              <p>{node.description}</p>
             </div>
           </Item>
         ))}
@@ -52,22 +55,22 @@ export default Shows;
 
 export const query = graphql`
   query ShowsQuery {
-    allContentfulPodcast(filter: { active: { eq: true } }) {
+    allPodcast(filter: { active: { eq: true } }, sort: { name: ASC }) {
       edges {
         node {
           id
           name
           image {
-            gatsbyImageData(
-              layout: FULL_WIDTH
-              placeholder: BLURRED
-              breakpoints: [38, 75, 150, 225, 300]
-              sizes: "(max-width: 150px) 100vw, 150px"
-            )
+            childImageSharp {
+              gatsbyImageData(
+                layout: FULL_WIDTH
+                placeholder: BLURRED
+                breakpoints: [38, 75, 150, 225, 300]
+                sizes: "(max-width: 150px) 100vw, 150px"
+              )
+            }
           }
-          description {
-            description
-          }
+          description
           fields {
             slug
           }

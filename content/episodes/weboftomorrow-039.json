@@ -1,0 +1,18 @@
+{
+  "name": "39: Gatsby - Kyle Mathews",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 39,
+  "shortDescription": "Kyle Mathews is the creator of Gatsby, a blazing fast React static site generator. He talks about why he made Gatsby, why it's so fast, and why you should use it.",
+  "publicationDate": "2017-08-07T00:00-07:00",
+  "duration": "00:48:15",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/2017-08-07-39.mp3",
+  "audioLength": 44548581,
+  "guid": "9765cfcb-9376-5d44-bdd3-5e4854de4c55",
+  "hosts": [
+    "adam-garrett-harris"
+  ],
+  "guests": [
+    "kyle-mathews"
+  ],
+  "showNotes": "- [Gatsby Website](https://www.gatsbyjs.org/)\n- [Gatsby Github](https://github.com/gatsbyjs/gatsby)\n- [Plugins wishlist (and example sites)](https://github.com/gatsbyjs/gatsby/issues/1199)\n\n\n>I think most people are capable of doing a lot more than they think they can. It's just letting yourself believe that and then putting in the time to get there.\n>\n>Kyle Mathews\n"
+}

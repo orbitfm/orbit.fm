@@ -1,0 +1,22 @@
+{
+  "name": "Dave Smith",
+  "image": "../images/people/dave-smith.jpg",
+  "description": "Dave is a software engineer working on Amazon Alexa and a co-host The Soft Skills Engineering podcast. He was previously a panelist on the JavaScript Jabber podcast and an Engineering Director at HireVue.",
+  "links": [
+    {
+      "name": "Dave Smith's Twitter",
+      "url": "https://twitter.com/djsmith42",
+      "linkType": "twitter"
+    },
+    {
+      "name": "Dave Smith's Medium",
+      "url": "https://medium.com/@djsmith42",
+      "linkType": "medium"
+    },
+    {
+      "name": "Soft Skills Engineering",
+      "url": "https://softskills.audio/",
+      "linkType": "podcast"
+    }
+  ]
+}

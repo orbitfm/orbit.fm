@@ -25,8 +25,8 @@ const ShowImage = styled.span`
 `;
 
 const IndexPage = ({ data }) => {
-  const episodes = data.allContentfulPodcast.edges
-    .reduce((a, e) => [...a, ...e.node.episode], [])
+  const episodes = data.allPodcast.edges
+    .reduce((a, e) => [...a, ...e.node.episodes], [])
     .sort((a, b) => {
       if (a.publicationDate > b.publicationDate) {
         return -1;
@@ -47,11 +47,14 @@ const IndexPage = ({ data }) => {
         sidePanelChildren={
           <Listing>
             <h2>Shows</h2>
-            {data.allContentfulPodcast.edges.map(({ node }) => (
+            {data.allPodcast.edges.map(({ node }) => (
               <Show key={node.id}>
                 <ShowImage>
                   <Link to={`/${node.fields.slug}`}>
-                    <GatsbyImage image={node.image.gatsbyImageData} alt="" />
+                    <GatsbyImage
+                      image={node.image.childImageSharp.gatsbyImageData}
+                      alt=""
+                    />
                   </Link>
                 </ShowImage>
                 <p>{node.name}</p>
@@ -66,7 +69,7 @@ const IndexPage = ({ data }) => {
             publicationDate={episode.publicationDate}
             name={episode.name}
             path={episode.fields.path}
-            fluidImage={episode.podcast.image.gatsbyImageData}
+            fluidImage={episode.podcast.image.childImageSharp.gatsbyImageData}
             hosts={(episode.hosts || []).map(h => h.name)}
             podcastName={episode.podcast.name}
             podcastPath={`/${episode.podcast.fields.slug}`}
@@ -89,24 +92,26 @@ export const query = graphql`
         description
       }
     }
-    allContentfulPodcast(filter: { active: { eq: true } }) {
+    allPodcast(filter: { active: { eq: true } }, sort: { name: ASC }) {
       edges {
         node {
           id
           name
           shortDescription
           image {
-            gatsbyImageData(
-              layout: FULL_WIDTH
-              placeholder: BLURRED
-              breakpoints: [19, 37, 75, 112, 150]
-              sizes: "(max-width: 75px) 100vw, 75px"
-            )
+            childImageSharp {
+              gatsbyImageData(
+                layout: FULL_WIDTH
+                placeholder: BLURRED
+                breakpoints: [19, 37, 75, 112, 150]
+                sizes: "(max-width: 75px) 100vw, 75px"
+              )
+            }
           }
           fields {
             slug
           }
-          episode {
+          episodes {
             id
             name
             publicationDate
@@ -124,12 +129,14 @@ export const query = graphql`
                 slug
               }
               image {
-                gatsbyImageData(
-                  layout: FULL_WIDTH
-                  placeholder: BLURRED
-                  breakpoints: [175, 350, 700, 1050, 1400]
-                  sizes: "(max-width: 700px) 100vw, 700px"
-                )
+                childImageSharp {
+                  gatsbyImageData(
+                    layout: FULL_WIDTH
+                    placeholder: BLURRED
+                    breakpoints: [175, 350, 700, 1050, 1400]
+                    sizes: "(max-width: 700px) 100vw, 700px"
+                  )
+                }
               }
             }
           }

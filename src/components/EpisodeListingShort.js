@@ -37,7 +37,7 @@ const Episode = ({ episode }) => (
     <EpisodeItem>
       <Link to={episode.fields.path}>
         <EpisodePodcastImage
-          src={episode.podcast.image.file.url}
+          src={episode.podcast.image.publicURL}
           alt={`${episode.podcast.name} logo`}
         />
       </Link>

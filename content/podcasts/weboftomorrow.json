@@ -1,0 +1,58 @@
+{
+  "name": "Web of Tomorrow",
+  "active": true,
+  "shortDescription": "A podcast about the web and the people who build it.",
+  "description": "In each episode Adam interviews somebody who works in the web world as a designer, developer, manager, advocate, or founder. These are people who have built something awesome or are experts in something awesome. Together we're all building the web of tomorrow.",
+  "image": "../images/podcasts/weboftomorrow.png",
+  "primaryColor": "#4cb5d2",
+  "hosts": [
+    "adam-garrett-harris"
+  ],
+  "subscriptionLinks": [
+    {
+      "name": "Web of Tomorrow RSS Link",
+      "url": "http://www.orbit.fm/weboftomorrow/feed.rss",
+      "linkType": "rss"
+    },
+    {
+      "name": "Web of Tomorrow iTunes Link",
+      "url": "https://itunes.apple.com/us/podcast/web-of-tomorrow/id1033636563",
+      "linkType": "itunes"
+    },
+    {
+      "name": "Web of Tomorrow Overcast",
+      "url": "https://overcast.fm/itunes1033636563/web-of-tomorrow",
+      "linkType": "overcast"
+    },
+    {
+      "name": "Web of Tomorrow Pocket Casts",
+      "url": "http://pca.st/sIRh",
+      "linkType": "pocket-casts"
+    },
+    {
+      "name": "Web of Tomorrow Stitcher Link",
+      "url": "https://www.stitcher.com/podcast/orbitfm/web-of-tomorrow",
+      "linkType": "stitcher-logo"
+    },
+    {
+      "name": "Web of Tomorrow Google Play Link",
+      "url": "https://play.google.com/music/m/Iiner35ag2pcyhsp6zy3myk5z6e?t=Web_of_Tomorrow",
+      "linkType": "google-play"
+    },
+    {
+      "name": "Web of Tomorrow Spotify Link",
+      "url": "https://open.spotify.com/show/6jczwMXCW7qCdVFjikqcVf",
+      "linkType": "spotify"
+    },
+    {
+      "name": "Web of Tomorrow YouTube Link",
+      "url": "https://www.youtube.com/channel/UCXzAn1N1xGxRmw_p_sPPBMA",
+      "linkType": "youtube"
+    },
+    {
+      "name": "Web of Tomorrow Twitter",
+      "url": "https://twitter.com/weboftomorrowfm",
+      "linkType": "twitter"
+    }
+  ]
+}

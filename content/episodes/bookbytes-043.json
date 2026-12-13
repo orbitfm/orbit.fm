@@ -1,0 +1,17 @@
+{
+  "name": "43: Pico-8 Zine",
+  "podcast": "bookbytes",
+  "episodeNumber": 43,
+  "shortDescription": "Jason and Adam learn about making games for a fantasy console with a lot of constraints.",
+  "publicationDate": "2021-06-21",
+  "recordingDate": "2021-05-25",
+  "duration": "00:33:16",
+  "audioUrl": "https://bookbytes.s3-us-west-2.amazonaws.com/bb-043.mp3",
+  "audioLength": 16246344,
+  "guid": "9f8a24f3-8356-5966-adfb-38b75373890d",
+  "hosts": [
+    "jason-staten",
+    "adam-garrett-harris"
+  ],
+  "showNotes": "[Pico-8 Zine](https://sectordub.itch.io/pico-8-fanzine-1)\n\n[Pico-8](https://www.lexaloffle.com/pico-8.php)\n\n[Lua](https://www.lua.org)\n\n[LÖVE](https://love2d.org)\n\n[Mari0](https://en.wikipedia.org/wiki/Mari0)\n\n[Neovim](https://neovim.io)\n\n[Hammerspoon](http://www.hammerspoon.org)\n\n[Mario Paint](https://en.wikipedia.org/wiki/Mario_Paint)\n\n[The (full) Star Wars Cantina on Mario Paint Composer 2.0](https://youtu.be/KIxPrKYCLVA)\n\n[Celeste on Pico-8](https://www.lexaloffle.com/bbs/?tid=2145)\n\n[Celeste on Switch](https://www.nintendo.com/games/detail/celeste-switch/)\n\n[Annotated Celeste code on GitHub](https://github.com/charlietran/celeste-pico8-annotated)\n\n[PAT Shooter](https://www.lexaloffle.com/bbs/?pid=10183)\n\n[TIC-80](https://tic80.com/)\n\n[Phil Hagelberg (technomancy)](https://technomancy.us/)\n\n[Fennel](https://fennel-lang.org/)\n\n[This is my Mech](https://technomancy.itch.io/this-is-my-mech)\n\n[Blog post about This is my Mech](https://technomancy.us/190)\n\n[MakeCode Arcade](https://arcade.makecode.com/)\n\n[Adafruit PyGamer](https://learn.adafruit.com/adafruit-pygamer)"
+}

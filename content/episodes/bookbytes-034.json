@@ -1,0 +1,18 @@
+{
+  "name": "34: Life in Code",
+  "podcast": "bookbytes",
+  "episodeNumber": 34,
+  "shortDescription": "Adam tells the story of how Ellen got into programming, Jason describes the barriers of the current online courses, Megan talks about the sexism Ellen experienced, and they talk about Y2K and ponder the difference between life and AI.",
+  "publicationDate": "2020-08-24",
+  "recordingDate": "2020-05-26",
+  "duration": "00:55:43",
+  "audioUrl": "https://bookbytes.s3-us-west-2.amazonaws.com/bb-034.mp3",
+  "audioLength": 27024816,
+  "guid": "150e6062-7a2f-52f6-8ca8-d04b72241543",
+  "hosts": [
+    "jason-staten",
+    "adam-garrett-harris",
+    "megan-duclos"
+  ],
+  "showNotes": "[Life in Code](https://www.goodreads.com/book/show/31450584-life-in-code)\n\n[The Imposters Handbook](https://www.orbit.fm/bookbytes/10)\n\n[Xkcd - Ten Thousand](https://xkcd.com/1053/)\n\n[Technically Wrong](https://www.orbit.fm/bookbytes/6)\n\n[You Look Like a Thing and I Love You](https://www.orbit.fm/bookbytes/33)"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "9: Arrays and Objects",
+  "podcast": "weboftomorrow",
+  "episodeNumber": 9,
+  "shortDescription": "In which we talk about variables in JavaScript, including arrays and objects.",
+  "publicationDate": "2015-10-22T00:00-07:00",
+  "duration": "00:15:30",
+  "audioUrl": "https://s3.amazonaws.com/weboftomorrow/2015-10-22-9.m4a",
+  "audioLength": 31032794,
+  "guid": "b4e40553-699b-55b7-8db6-c15980fcedbe",
+  "hosts": [
+    "riley-carasquillo"
+  ]
+}

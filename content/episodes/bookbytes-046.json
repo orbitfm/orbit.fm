@@ -1,0 +1,17 @@
+{
+  "name": "46: A Mind at Play",
+  "podcast": "bookbytes",
+  "episodeNumber": 46,
+  "shortDescription": "Adam and Jason finally learn about the guy who invented the Information Age and how the transmission of data over long distances is even possible.",
+  "publicationDate": "2022-09-19",
+  "recordingDate": "2022-02-10",
+  "duration": "01:01:19",
+  "audioUrl": "https://bookbytes.s3.us-west-2.amazonaws.com/bb-046.mp3",
+  "audioLength": 29474223,
+  "guid": "b3221644-f1b2-582e-aea9-b0049a6f9a2c",
+  "hosts": [
+    "jason-staten",
+    "adam-garrett-harris"
+  ],
+  "showNotes": "[A Mind at Play](https://en.wikipedia.org/wiki/A_Mind_at_Play)\n\n[Claude Shannon](https://en.wikipedia.org/wiki/Claude_Shannon)\n\n[Vannevar Bush](https://en.wikipedia.org/wiki/Vannevar_Bush)\n\n[Differential analyser](https://en.wikipedia.org/wiki/Differential_analyser)\n\n[Boolean Logic](https://en.wikipedia.org/wiki/Boolean_algebra)\n\n[Bell Labs](https://en.wikipedia.org/wiki/Bell_Labs)\n\n[Alan Turing](https://en.wikipedia.org/wiki/Alan_Turing)\n\n[One-time pad](https://en.wikipedia.org/wiki/One-time_pad)\n\n[Bit](https://en.wikipedia.org/wiki/Bit)\n\n[Shannon Limit](https://en.wikipedia.org/wiki/Channel_capacity)\n\n[A Mathematical Theory of Communication](https://en.wikipedia.org/wiki/A_Mathematical_Theory_of_Communication)\n\n[Betty Shannon](https://en.wikipedia.org/wiki/Betty_Shannon)\n\n[Shannon's Mouse](https://en.wikipedia.org/wiki/Claude_Shannon#Shannon's_mouse)\n\n[AlphaGo](https://en.wikipedia.org/wiki/AlphaGo)\n\n[Creative Thinking speech](http://www1.ece.neu.edu/~naderi/Claude%20Shannon.html)\n\n[Talks at Google - A Mind at Play](https://www.youtube.com/watch?v=M9hfWiQKhcs)\n\n[Solving Wordle using information theory](https://www.youtube.com/watch?v=v68zYyaEmEA)\n\n[The Bit Player](https://www.imdb.com/title/tt5015534/)\n\n[Claude Shannon demonstrates \"Theseus\" Machine Learning @ Bell Labs](https://www.youtube.com/watch?v=_9_AEVQ_p74)\n\n[Programming zines by Julia Evans](https://wizardzines.com)\n\n[Code: The Hidden Language](https://en.wikipedia.org/wiki/Code:_The_Hidden_Language_of_Computer_Hardware_and_Software)"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Jason Staten",
+  "image": "../images/people/jason-staten.jpg",
+  "description": "Jason is a full-stack developer and team lead at Domo in Utah. When he's not on the computer, he's often doing ham radio.",
+  "links": [
+    {
+      "name": "Jason's Twitter",
+      "url": "https://twitter.com/statenjason",
+      "linkType": "twitter"
+    },
+    {
+      "name": "Jason's Website",
+      "url": "http://jxs.me/",
+      "linkType": "website"
+    }
+  ]
+}

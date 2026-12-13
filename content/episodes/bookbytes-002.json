@@ -1,0 +1,21 @@
+{
+  "name": "2: Apprenticeship Patterns Ch 1-2",
+  "podcast": "bookbytes",
+  "episodeNumber": 2,
+  "shortDescription": "How do you set yourself up for success in your career as a software engineer? How do you learn? How do you go from junior to senior?",
+  "publicationDate": "2018-03-12T00:00-07:00",
+  "duration": "00:51:18",
+  "audioUrl": "https://s3-us-west-2.amazonaws.com/bookbytes/bb-002.mp3",
+  "audioLength": 73918571,
+  "guid": "296c3327-ca3b-514b-93c6-768a6827d8f9",
+  "hosts": [
+    "adam-garrett-harris",
+    "jen-luker",
+    "safia-abdalla",
+    "jason-staten"
+  ],
+  "tags": [
+    "apprenticeship-patterns"
+  ],
+  "showNotes": "We talk about emptying your cup, how we learn, what our first languages where, the empathy gap between junior and senior developers, grumpy senior developers, the speaker confessions, watching people debug on Twitch, programming koans, showing your enthusiasm, exposing your ignorance, and walking through doors.\n\n- [Apprenticeship Patterns](https://web.archive.org/web/20171110024103/http://chimera.labs.oreilly.com/books/1234000001813/index.html)\n- [Twitter thread from Saron Yitbarekf](https://twitter.com/saronyitbarek/status/946562500065083392)\n- [Safia's blog](https://blog.safia.rocks/)\n- [Front-end Job Interview Questions](https://github.com/h5bp/Front-end-Developer-Interview-Questions)\n- [Cracking the Coding Interview](https://www.amazon.com/Cracking-Coding-Interview-Programming-Questions/dp/0984782850)\n- [orbit.fm/bookbytes/giveaway](https://www.orbit.fm/bookbytes/giveaway/)"
+}

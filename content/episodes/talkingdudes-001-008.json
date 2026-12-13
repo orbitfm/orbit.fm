@@ -1,0 +1,17 @@
+{
+  "name": "8: Netflix Picks and Unpicks",
+  "podcast": "talkingdudes",
+  "season": 1,
+  "episodeNumber": 8,
+  "shortDescription": "In which we discuss picks on Netflix and things you shouldn't watch on Netflix.",
+  "publicationDate": "2015-07-31T00:00-07:00",
+  "duration": "00:34:22",
+  "audioUrl": "https://s3.amazonaws.com/talkingdudes/2015-07-31-8.mp3",
+  "audioLength": 33003256,
+  "guid": "23438cc1-5c09-56ee-95b4-56847435e62e",
+  "hosts": [
+    "adam-garrett-harris",
+    "jonathan-caldwell"
+  ],
+  "showNotes": "## Picks\n\n- [Video Game Highschool](https://www.youtube.com/show/videogamehighschoolvghs)- Jonathan\n- [Bartender](http://www.macbartender.com/)- Adam\n- [iStat Menus](https://bjango.com/mac/istatmenus/)- Adam"
+}
