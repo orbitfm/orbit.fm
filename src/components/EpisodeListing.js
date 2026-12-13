@@ -57,7 +57,7 @@ const EpisodeListing = ({
   name,
   path,
   fluidImage,
-  podcastHosts,
+  hosts,
   podcastName,
   podcastPath,
 }) => (
@@ -79,7 +79,9 @@ const EpisodeListing = ({
       <EpisodeTitle>
         <Link to={path}>{name}</Link>
       </EpisodeTitle>
-      <p>Hosts: {humanizeList(podcastHosts, { oxfordComma: true })}</p>
+      {hosts && hosts.length > 0 && (
+        <p>Hosts: {humanizeList(hosts, { oxfordComma: true })}</p>
+      )}
       <p>{shortDescription}</p>
     </Details>
   </Container>
@@ -91,7 +93,7 @@ EpisodeListing.propTypes = {
   name: PropTypes.string.isRequired,
   path: PropTypes.string.isRequired,
   imageUrl: PropTypes.string,
-  podcastHosts: PropTypes.arrayOf(PropTypes.string).isRequired,
+  hosts: PropTypes.arrayOf(PropTypes.string),
   podcastName: PropTypes.string.isRequired,
   podcastPath: PropTypes.string.isRequired,
 };

@@ -49,7 +49,7 @@ export default ({ data }) => {
                 publicationDate={e.publicationDate}
                 name={e.name}
                 path={e.fields.path}
-                podcastHosts={e.podcast.hosts.map(h => h.name)}
+                hosts={(e.hosts || []).map(h => h.name)}
                 podcastName={e.podcast.name}
                 podcastPath={`/${e.podcast.fields.slug}`}
               />
@@ -112,16 +112,13 @@ export const query = graphql`
         fields {
           path
         }
+        hosts {
+          name
+        }
         podcast {
           name
           description {
             description
-          }
-          hosts {
-            name
-            fields {
-              slug
-            }
           }
           fields {
             slug
