@@ -55,7 +55,7 @@ export default Shows;
 
 export const query = graphql`
   query ShowsQuery {
-    allPodcast(filter: { active: { eq: true } }, sort: { name: ASC }) {
+    allPodcast(filter: { active: { eq: true } }, sort: { order: ASC }) {
       edges {
         node {
           id

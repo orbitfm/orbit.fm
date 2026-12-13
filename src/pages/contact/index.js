@@ -108,7 +108,7 @@ export default ContactPage;
 
 export const query = graphql`
   query ContactQuery {
-    allPodcast(filter: { active: { eq: true } }, sort: { name: ASC }) {
+    allPodcast(filter: { active: { eq: true } }, sort: { order: ASC }) {
       edges {
         node {
           id

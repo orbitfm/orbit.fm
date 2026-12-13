@@ -1,6 +1,7 @@
 {
   "name": "Web of Tomorrow",
   "active": true,
+  "order": 3,
   "shortDescription": "A podcast about the web and the people who build it.",
   "description": "In each episode Adam interviews somebody who works in the web world as a designer, developer, manager, advocate, or founder. These are people who have built something awesome or are experts in something awesome. Together we're all building the web of tomorrow.",
   "image": "../images/podcasts/weboftomorrow.png",

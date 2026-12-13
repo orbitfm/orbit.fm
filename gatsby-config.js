@@ -96,6 +96,7 @@ module.exports = {
                     slug: 'master',
                   },
                   description: query.site.siteMetadata.description,
+                  imageUrl: `https:${query.site.siteMetadata.coverArt}`,
                 },
               }),
             serialize: ({ query }) =>

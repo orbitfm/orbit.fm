@@ -1,6 +1,7 @@
 {
   "name": "Talking Dudes",
   "active": true,
+  "order": 4,
   "shortDescription": "A show with two dudes talking",
   "description": "Join Jonathan and Adam as they talk about what's going on in their lives, the movies they're watching, and whatever else they decide to talk about. They both work in tech (development and IT), love movies, board games, and technology, and they're both Christians.",
   "image": "../images/podcasts/talkingdudes.png",

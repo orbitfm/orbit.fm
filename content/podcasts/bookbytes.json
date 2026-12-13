@@ -1,6 +1,7 @@
 {
   "name": "BookBytes",
   "active": true,
+  "order": 1,
   "shortDescription": "A book club for developers.",
   "description": "BookBytes is a book club podcast for developers. Each episode the hosts discuss part of a book they've been reading. And they also chat with authors about their books. The books are about development, design, ethics, history, and soft skills. Sometimes there are tangents (also known as footnotes).",
   "image": "../images/podcasts/bookbytes.png",

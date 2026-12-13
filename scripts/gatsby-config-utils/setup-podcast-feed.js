@@ -1,9 +1,12 @@
 const { DateTime } = require('luxon');
 
 const setupPodcastFeed = ({ podcast, categories, siteMetadata }) => {
-  const imageUrl = podcast.image
-    ? `${siteMetadata.siteUrl}${podcast.image.publicURL}`
-    : ``;
+  const imageUrl =
+    podcast.imageUrl !== undefined
+      ? podcast.imageUrl
+      : podcast.image
+      ? `${siteMetadata.siteUrl}${podcast.image.publicURL}`
+      : ``;
 
   return {
     title: podcast.name,

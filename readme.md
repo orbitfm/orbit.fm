@@ -37,6 +37,7 @@ Images are paths relative to the JSON file, like `"image": "../images/people/ada
 
 Copy the latest episode of the show in `content/episodes` to a new file named after the show and episode number (`bookbytes-048.json`) and update its fields:
 
+- `episodeNumber` (with `season`, if the show has seasons) decides the episode's URL.
 - `publicationDate` is an ISO date (`2023-11-10`).
 - `duration` is `hh:mm:ss`, and `audioLength` is the size of the audio file in bytes.
 - `showNotes` is Markdown.

@@ -54,6 +54,8 @@ exports.createSchemaCustomization = ({ actions }) => {
     type Podcast implements Node @dontInfer {
       name: String!
       active: Boolean
+      "Where the podcast comes in lists of shows"
+      order: Int
       shortDescription: String
       description: String
       image: File @fileByRelativePath
@@ -171,17 +173,30 @@ exports.createResolvers = ({ createResolvers }) => {
             await findAll(context, `Podcast`, podcast =>
               (podcast.hosts || []).includes(source.fields.slug)
             )
-          ).sort((a, b) => a.name.localeCompare(b.name)),
+          ).sort((a, b) => a.order - b.order),
       },
       episodes: {
-        resolve: async (source, args, context) =>
-          (
-            await findAll(context, `Episode`, episode =>
-              [...(episode.hosts || []), ...(episode.guests || [])].includes(
-                source.fields.slug
-              )
+        resolve: async (source, args, context) => {
+          const episodes = await findAll(context, `Episode`, episode =>
+            [...(episode.hosts || []), ...(episode.guests || [])].includes(
+              source.fields.slug
             )
-          ).sort(newestFirst),
+          );
+          const podcasts = await findAll(context, `Podcast`, () => true);
+          const order = Object.fromEntries(
+            podcasts.map(podcast => [podcast.fields.slug, podcast.order])
+          );
+          // Episodes of different podcasts published on the same day follow
+          // the order of the podcasts.
+          return episodes.sort(
+            (a, b) =>
+              (b.publicationDate || ``).localeCompare(
+                a.publicationDate || ``
+              ) ||
+              order[a.podcast] - order[b.podcast] ||
+              newestFirst(a, b)
+          );
+        },
       },
     },
   });
@@ -199,7 +214,7 @@ exports.createPages = async ({ graphql, actions, reporter }) => {
           }
         }
       }
-      allEpisode {
+      allEpisode(sort: { fields: { slug: ASC } }) {
         nodes {
           id
           podcast {
@@ -237,7 +252,15 @@ exports.createPages = async ({ graphql, actions, reporter }) => {
       },
     });
   });
+  const episodePaths = new Set();
   result.data.allEpisode.nodes.forEach(node => {
+    // Two episodes can end up with the same path (Web of Tomorrow has two
+    // numbered 11). The first one by file name gets the page.
+    if (episodePaths.has(node.fields.path)) {
+      reporter.warn(`More than one episode has the path ${node.fields.path}`);
+      return;
+    }
+    episodePaths.add(node.fields.path);
     createPage({
       path: node.fields.path,
       component: path.resolve(`./src/templates/episode.js`),
