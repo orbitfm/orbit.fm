@@ -1,5 +1,5 @@
 import React from 'react';
-import styled from 'react-emotion';
+import styled from '@emotion/styled';
 
 const BLUE = '#3FB3D2';
 const BLUE_DARK = '#1A83A1';

@@ -1,8 +1,8 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 import { Link } from 'gatsby';
-import Img from 'gatsby-image';
-import styled from 'react-emotion';
+import { GatsbyImage } from 'gatsby-plugin-image';
+import styled from '@emotion/styled';
 
 const Host = styled.div`
   display: flex;
@@ -34,7 +34,7 @@ const PodcastInfo = ({
   <div>
     {fluidImage && (
       <Image>
-        <Img fluid={fluidImage} alt={podcastName} />
+        <GatsbyImage image={fluidImage} alt={podcastName} />
       </Image>
     )}
     <p>{podcastDescription}</p>
@@ -43,7 +43,7 @@ const PodcastInfo = ({
       <Link to={`/people/${h.fields.slug}`} key={h.id}>
         <Host>
           <HostImage>
-            <Img fluid={h.image.fluid} />
+            <GatsbyImage image={h.image.gatsbyImageData} alt="" />
           </HostImage>
           <p>{h.name}</p>
         </Host>

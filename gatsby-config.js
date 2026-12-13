@@ -6,6 +6,8 @@ const query = require('./scripts/gatsby-config-utils/podcast-query');
 const topQuery = require('./scripts/gatsby-config-utils/podcast-top-query');
 
 module.exports = {
+  // Keep URLs exactly as Gatsby 2 generated them (no forced trailing slash).
+  trailingSlash: `ignore`,
   siteMetadata: {
     title: `Orbit FM`,
     description: `Orbit FM is a place with podcasts.`,
@@ -27,6 +29,7 @@ module.exports = {
           generatePodcastFeedConfig({
             index: 0,
             name: 'bookbytes',
+            title: 'BookBytes',
             categories: [
               { name: `Technology`, sub: [] },
               { name: `Education`, sub: [] },
@@ -36,6 +39,7 @@ module.exports = {
           generatePodcastFeedConfig({
             index: 1,
             name: 'imprint',
+            title: 'Imprint',
             categories: [
               { name: `Religion & Spirituality`, sub: [`Christianity`] },
               { name: `Arts`, sub: [`Books`] },
@@ -44,6 +48,7 @@ module.exports = {
           generatePodcastFeedConfig({
             index: 2,
             name: 'talkingdudes',
+            title: 'Talking Dudes',
             categories: [
               { name: `Society & Culture`, sub: [] },
               { name: `Education`, sub: [] },
@@ -52,6 +57,7 @@ module.exports = {
           generatePodcastFeedConfig({
             index: 3,
             name: 'weboftomorrow',
+            title: 'Web of Tomorrow',
             categories: [
               { name: `Technology`, sub: [] },
               { name: `Education`, sub: [] },
@@ -60,6 +66,7 @@ module.exports = {
           {
             query,
             output: `master.rss`,
+            title: 'Orbit FM master feed',
             setup: ({ query }) =>
               setupPodcastFeed({
                 categories: [
@@ -126,13 +133,20 @@ module.exports = {
         accessToken: process.env.CONTENTFUL_ACCESS_TOKEN,
       },
     },
-    {
-      resolve: `gatsby-plugin-google-analytics`,
-      options: {
-        trackingId: process.env.GOOGLE_ANALYTICS_TRACKING_ID,
-        anonymize: true,
-      },
-    },
+    // The plugin now fails the build without a tracking ID, so only load it
+    // when one is configured (it is optional for local development).
+    ...(process.env.GOOGLE_ANALYTICS_TRACKING_ID
+      ? [
+          {
+            resolve: `gatsby-plugin-google-analytics`,
+            options: {
+              trackingId: process.env.GOOGLE_ANALYTICS_TRACKING_ID,
+              anonymize: true,
+            },
+          },
+        ]
+      : []),
+    `gatsby-plugin-image`,
     `gatsby-transformer-sharp`,
     `gatsby-plugin-sharp`,
     `gatsby-transformer-json`,

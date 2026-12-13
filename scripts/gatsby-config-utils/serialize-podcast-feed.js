@@ -1,5 +1,6 @@
 const { DateTime } = require('luxon');
 const humanizeList = require('humanize-list');
+const legacyEpisodeGuid = require('./legacy-episode-guid');
 
 const removeScheme = url => url.replace(/^https?:\/\//, '');
 
@@ -20,7 +21,7 @@ const serializePodcastFeed = ({ podcast, siteMetadata }) =>
           description:
             episode.shortDescription || `Episode ${episode.episodeNumber}`,
           url: `${siteMetadata.siteUrl}/${episode.fields.path}`,
-          guid: episode.id,
+          guid: legacyEpisodeGuid(episode),
           author: episode.hosts.map(h => h.name, {
             oxfordComma: true,
           }),

@@ -1,7 +1,7 @@
 import React from 'react';
-import styled from 'react-emotion';
+import styled from '@emotion/styled';
 import { graphql, Link } from 'gatsby';
-import Img from 'gatsby-image';
+import { GatsbyImage } from 'gatsby-plugin-image';
 
 import Layout from '../components/Layout';
 import Page from '../components/Page';
@@ -51,7 +51,7 @@ const IndexPage = ({ data }) => {
               <Show key={node.id}>
                 <ShowImage>
                   <Link to={`/${node.fields.slug}`}>
-                    <Img fluid={node.image.fluid} />
+                    <GatsbyImage image={node.image.gatsbyImageData} alt="" />
                   </Link>
                 </ShowImage>
                 <p>{node.name}</p>
@@ -66,7 +66,7 @@ const IndexPage = ({ data }) => {
             publicationDate={episode.publicationDate}
             name={episode.name}
             path={episode.fields.path}
-            fluidImage={episode.podcast.image.fluid}
+            fluidImage={episode.podcast.image.gatsbyImageData}
             podcastHosts={episode.podcast.hosts.map(h => h.name)}
             podcastName={episode.podcast.name}
             podcastPath={`/${episode.podcast.fields.slug}`}
@@ -96,9 +96,12 @@ export const query = graphql`
           name
           shortDescription
           image {
-            fluid(maxWidth: 75) {
-              ...GatsbyContentfulFluid
-            }
+            gatsbyImageData(
+              layout: FULL_WIDTH
+              placeholder: BLURRED
+              breakpoints: [19, 37, 75, 112, 150]
+              sizes: "(max-width: 75px) 100vw, 75px"
+            )
           }
           fields {
             slug
@@ -118,9 +121,12 @@ export const query = graphql`
                 slug
               }
               image {
-                fluid(maxWidth: 700) {
-                  ...GatsbyContentfulFluid
-                }
+                gatsbyImageData(
+                  layout: FULL_WIDTH
+                  placeholder: BLURRED
+                  breakpoints: [175, 350, 700, 1050, 1400]
+                  sizes: "(max-width: 700px) 100vw, 700px"
+                )
               }
               hosts {
                 id

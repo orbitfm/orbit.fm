@@ -4,38 +4,37 @@
   "version": "1.0.0",
   "author": "Adam Garrett-Harris <hello@orbit.fm>",
   "dependencies": {
-    "emotion": "^9.2.6",
-    "emotion-server": "^9.2.6",
-    "gatsby": "^2.13.40",
-    "gatsby-image": "^2.2.7",
-    "gatsby-plugin-emotion": "^2.0.6",
-    "gatsby-plugin-feed": "^2.3.5",
-    "gatsby-plugin-google-analytics": "^2.0.7",
-    "gatsby-plugin-netlify": "^2.0.3",
-    "gatsby-plugin-react-helmet": "^3.0.1",
-    "gatsby-plugin-sharp": "^2.0.10",
-    "gatsby-plugin-typography": "^2.2.1",
-    "gatsby-source-contentful": "^2.0.9",
-    "gatsby-source-filesystem": "^2.0.6",
-    "gatsby-transformer-json": "^2.1.5",
-    "gatsby-transformer-sharp": "^2.1.7",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "gatsby": "^5.16.1",
+    "gatsby-plugin-emotion": "^8.16.0",
+    "gatsby-plugin-feed": "^5.16.0",
+    "gatsby-plugin-google-analytics": "^5.16.0",
+    "gatsby-plugin-image": "^3.16.0",
+    "gatsby-plugin-netlify": "^5.1.1",
+    "gatsby-plugin-react-helmet": "^6.16.0",
+    "gatsby-plugin-sharp": "^5.16.0",
+    "gatsby-plugin-typography": "^5.16.0",
+    "gatsby-source-contentful": "^8.17.0",
+    "gatsby-source-filesystem": "^5.16.0",
+    "gatsby-transformer-json": "^5.16.0",
+    "gatsby-transformer-sharp": "^5.16.0",
     "humanize-list": "^1.0.1",
     "husky": "^1.1.2",
     "left-pad": "^1.3.0",
     "lint-staged": "^7.3.0",
     "luxon": "^1.3.3",
     "prop-types": "^15.6.0",
-    "react": "^16.8.6",
+    "react": "^18.3.1",
     "react-audio-player": "^0.10.0",
-    "react-dom": "^16.8.6",
-    "react-emotion": "^9.2.6",
-    "react-helmet": "^5.2.0",
-    "react-redux": "^7.1.0",
+    "react-dom": "^18.3.1",
+    "react-helmet": "^6.1.0",
+    "react-redux": "^9.2.0",
     "react-router-dom": "^4.3.1",
     "react-typography": "^0.16.13",
+    "redux": "^5.0.1",
     "remarkable": "^1.7.1",
     "slug": "^0.9.1",
-    "strip-tags": "^0.1.1",
     "typography": "^0.16.17",
     "typography-theme-alton": "^0.15.10"
   },
@@ -69,6 +68,11 @@
   "husky": {
     "hooks": {
       "pre-commit": "lint-staged"
+    }
+  },
+  "overrides": {
+    "react-typography": {
+      "react": "$react"
     }
   }
 }
